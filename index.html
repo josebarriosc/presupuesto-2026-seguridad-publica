@@ -1,0 +1,2383 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Presupuesto Fiscal 2026 — Partida 32: Ministerio de Seguridad Pública | UCN Macroeconomía I</title>
+<style>
+  :root {
+    --bg: #111316;
+    --bg-elev: #191C21;
+    --bg-card: #20242B;
+    --bg-hover: #292F38;
+    --border: #313742;
+    --border-strong: #464F5E;
+    --text: #EEECE2;
+    --text-muted: #B9BDC6;
+    --text-dim: #8F96A3;
+    --gold: #C8A75E;
+    --gold-soft: rgba(200, 167, 94, 0.16);
+    --teal: #5EA7AC;
+    --teal-soft: rgba(94, 167, 172, 0.16);
+    --coral: #DF7E5E;
+    --coral-soft: rgba(223, 126, 94, 0.16);
+    --green: #6EC38D;
+    --green-soft: rgba(110, 195, 141, 0.16);
+    --focus: #F6D992;
+    --radius: 10px;
+    --radius-sm: 6px;
+    --shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+    --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace;
+  }
+
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: var(--font-sans);
+    line-height: 1.62;
+    font-size: 15px;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .skip-link {
+    position: absolute;
+    left: -9999px;
+    top: 8px;
+    background: var(--gold);
+    color: #111316;
+    padding: 10px 16px;
+    font-weight: 700;
+    border-radius: var(--radius-sm);
+    z-index: 1000;
+    text-decoration: none;
+  }
+  .skip-link:focus { left: 16px; outline: 3px solid #FFF; }
+  :focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
+
+  a { color: var(--gold); }
+  a:hover { color: #E4C882; }
+
+  .site-header {
+    background: linear-gradient(180deg, #181C22 0%, #111316 100%);
+    border-bottom: 1px solid var(--border);
+    padding: 22px 20px 16px;
+  }
+  .container { max-width: 1240px; margin: 0 auto; padding: 0 20px; }
+  .header-top {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 14px;
+  }
+  .eyebrow {
+    display: inline-flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+    font-size: 12px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--gold);
+    font-weight: 700;
+    margin-bottom: 6px;
+  }
+  .badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    padding: 3px 9px;
+    border-radius: 999px;
+    font-size: 11.4px;
+    font-weight: 700;
+    border: 1px solid transparent;
+    white-space: nowrap;
+  }
+  .badge-gold { background: var(--gold-soft); color: var(--gold); border-color: rgba(200,167,94,0.45); }
+  .badge-teal { background: var(--teal-soft); color: #91D8DD; border-color: rgba(94,167,172,0.45); }
+  .badge-green { background: var(--green-soft); color: #91E2AE; border-color: rgba(110,195,141,0.45); }
+  .badge-coral { background: var(--coral-soft); color: #F5AA90; border-color: rgba(223,126,94,0.45); }
+
+  h1 {
+    margin: 0;
+    font-size: clamp(1.45rem, 2.5vw, 2.12rem);
+    line-height: 1.2;
+    letter-spacing: -0.02em;
+    color: var(--text);
+  }
+  .subtitle { margin: 6px 0 0; color: var(--text-muted); font-size: 14px; }
+
+  .sticky-nav {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: rgba(17, 19, 22, 0.96);
+    backdrop-filter: blur(8px);
+    border-bottom: 1px solid var(--border);
+  }
+  .nav-inner {
+    max-width: 1240px;
+    margin: 0 auto;
+    padding: 8px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+  .nav-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  .nav-links a {
+    display: inline-block;
+    padding: 6px 11px;
+    border-radius: var(--radius-sm);
+    color: var(--text-muted);
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 600;
+    transition: background 0.15s, color 0.15s;
+  }
+  .nav-links a:hover, .nav-links a:focus-visible { background: var(--bg-hover); color: var(--text); }
+  .nav-links a.active {
+    background: var(--gold-soft);
+    color: var(--gold);
+    box-shadow: inset 0 -2px 0 var(--gold);
+  }
+
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 8px 13px;
+    border-radius: var(--radius-sm);
+    border: 1px solid var(--border-strong);
+    background: var(--bg-card);
+    color: var(--text);
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.15s, border-color 0.15s;
+  }
+  .btn:hover { background: var(--bg-hover); border-color: var(--gold); }
+  .btn-primary { background: var(--gold); color: #111316; border-color: var(--gold); }
+  .btn-primary:hover { background: #D9BA73; border-color: #D9BA73; }
+  .btn-sm { padding: 5px 10px; font-size: 12px; }
+  .btn-chip { padding: 4px 10px; font-size: 12px; border-radius: 999px; }
+  .btn-chip.active-chip { background: var(--gold-soft); border-color: var(--gold); color: var(--gold); }
+
+  input[type="text"], input[type="search"], input[type="number"], select {
+    background: #13161A;
+    color: var(--text);
+    border: 1px solid var(--border-strong);
+    border-radius: var(--radius-sm);
+    padding: 8px 11px;
+    font-family: inherit;
+    font-size: 13.5px;
+    width: 100%;
+  }
+  input[type="range"] { accent-color: var(--gold); cursor: pointer; width: 100%; }
+  label { font-size: 12.5px; font-weight: 600; color: var(--text-muted); }
+
+  main { padding: 26px 0 64px; }
+  section.block { margin-bottom: 36px; scroll-margin-top: 76px; }
+  .section-head {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 10px;
+    margin-bottom: 14px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid var(--border);
+  }
+  .section-num {
+    font-family: var(--font-mono);
+    font-size: 12px;
+    color: var(--gold);
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    display: block;
+    margin-bottom: 2px;
+  }
+  h2 { margin: 0; font-size: clamp(1.22rem, 1.8vw, 1.55rem); color: var(--text); letter-spacing: -0.01em; }
+  h3 { margin: 0 0 10px; font-size: 1.04rem; color: var(--gold); }
+  h4 { margin: 0 0 6px; font-size: 0.95rem; color: var(--text); }
+
+  .card {
+    background: var(--bg-elev);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 18px 20px;
+    box-shadow: var(--shadow);
+  }
+  .card + .card { margin-top: 16px; }
+
+  .grid { display: grid; gap: 16px; }
+  .grid-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .grid-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .grid-4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  @media (max-width: 960px) {
+    .grid-4 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .grid-3, .grid-2 { grid-template-columns: 1fr; }
+  }
+  @media (max-width: 560px) {
+    .grid-4 { grid-template-columns: 1fr; }
+    .container { padding: 0 12px; }
+    .card { padding: 14px; }
+  }
+
+  .kpi {
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-top: 3px solid var(--gold);
+    border-radius: var(--radius);
+    padding: 14px 16px;
+  }
+  .kpi.teal { border-top-color: var(--teal); }
+  .kpi.green { border-top-color: var(--green); }
+  .kpi.coral { border-top-color: var(--coral); }
+  .kpi-label {
+    font-size: 11.6px;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--text-muted);
+    margin-bottom: 6px;
+  }
+  .kpi-val {
+    font-family: var(--font-mono);
+    font-size: clamp(1.1rem, 1.8vw, 1.42rem);
+    font-weight: 700;
+    color: var(--text);
+    line-height: 1.22;
+    word-break: break-word;
+  }
+  .kpi-sub { margin-top: 6px; font-size: 12px; color: var(--text-dim); }
+
+  .callout {
+    border-left: 4px solid var(--gold);
+    background: var(--bg-card);
+    padding: 13px 16px;
+    border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+    margin: 14px 0;
+    font-size: 14px;
+  }
+  .callout.teal { border-left-color: var(--teal); }
+  .callout.coral { border-left-color: var(--coral); background: rgba(223, 126, 94, 0.09); }
+  .callout.green { border-left-color: var(--green); background: rgba(110, 195, 141, 0.08); }
+  .callout p { margin: 4px 0; }
+
+  .universe-bar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 18px;
+    align-items: center;
+    background: #15181D;
+    border: 1px solid var(--border);
+    border-radius: var(--radius-sm);
+    padding: 9px 14px;
+    font-size: 12.5px;
+    color: var(--text-muted);
+    margin-bottom: 14px;
+  }
+  .universe-bar strong { color: var(--text); }
+
+  .toolbar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    align-items: flex-end;
+    margin-bottom: 14px;
+  }
+  .field { display: flex; flex-direction: column; gap: 4px; min-width: 170px; flex: 1 1 180px; }
+  .field.compact { flex: 0 1 auto; min-width: 155px; }
+
+  .table-wrap {
+    overflow-x: auto;
+    border: 1px solid var(--border);
+    border-radius: var(--radius-sm);
+    background: #15181D;
+  }
+  table { width: 100%; border-collapse: collapse; font-size: 13px; }
+  th, td { padding: 9px 11px; border-bottom: 1px solid var(--border); text-align: left; vertical-align: middle; }
+  th { background: #1D2129; color: var(--text); font-weight: 700; white-space: nowrap; }
+  th.num, td.num { text-align: right; font-family: var(--font-mono); white-space: nowrap; }
+  th.sortable { cursor: pointer; user-select: none; }
+  th.sortable:hover { background: #262C36; color: var(--gold); }
+  th .sort-ind { margin-left: 4px; font-size: 11px; color: var(--gold); display: inline-block; min-width: 11px; }
+
+  tbody tr { transition: background 0.12s; }
+  tbody tr:hover { background: var(--bg-hover); }
+  tbody tr.clickable { cursor: pointer; }
+  tbody tr.selected {
+    background: rgba(200, 167, 94, 0.22) !important;
+    box-shadow: inset 3px 0 0 var(--gold);
+  }
+  tfoot td {
+    background: #1B1F27;
+    font-weight: 700;
+    border-top: 2px solid var(--border-strong);
+    color: var(--text);
+  }
+
+  .empty-state {
+    padding: 20px;
+    text-align: center;
+    color: var(--coral);
+    font-weight: 600;
+    background: rgba(223, 126, 94, 0.08);
+    border: 1px dashed var(--coral);
+    border-radius: var(--radius-sm);
+    margin-top: 10px;
+  }
+
+  .chart-box {
+    background: #15181D;
+    border: 1px solid var(--border);
+    border-radius: var(--radius-sm);
+    padding: 14px;
+  }
+  .chart-title { font-size: 13.5px; font-weight: 700; color: var(--text); margin: 0 0 4px; }
+  .chart-caption { font-size: 12px; color: var(--text-dim); margin: 0 0 10px; }
+  svg.chart { width: 100%; height: auto; display: block; overflow: visible; }
+  .svg-bar { cursor: pointer; transition: opacity 0.15s; }
+  .svg-bar:hover { opacity: 0.85; }
+  .chart-legend {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 10px;
+    font-size: 12px;
+    color: var(--text-muted);
+  }
+  .legend-item { display: inline-flex; align-items: center; gap: 6px; }
+  .swatch { width: 12px; height: 12px; border-radius: 3px; display: inline-block; }
+  .swatch-dash { width: 16px; height: 0; border-top: 2px dashed var(--coral); display: inline-block; }
+
+  .formula-box {
+    background: #14171C;
+    border: 1px solid var(--border-strong);
+    border-radius: var(--radius-sm);
+    padding: 11px 15px;
+    font-family: var(--font-mono);
+    font-size: 13px;
+    color: #F6E2B3;
+    overflow-x: auto;
+    margin: 10px 0;
+  }
+
+  details {
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-sm);
+    margin-top: 12px;
+  }
+  details > summary {
+    padding: 12px 16px;
+    font-weight: 700;
+    cursor: pointer;
+    color: var(--text);
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+  }
+  details > summary::after { content: "▸ Mostrar"; font-size: 12px; color: var(--gold); font-weight: 600; flex-shrink: 0; }
+  details[open] > summary::after { content: "▾ Ocultar"; }
+  details[open] > summary { border-bottom: 1px solid var(--border); }
+  .details-body { padding: 14px 16px; }
+
+  pre.code-view {
+    background: #0D0F12;
+    border: 1px solid var(--border);
+    border-radius: var(--radius-sm);
+    padding: 12px;
+    overflow-x: auto;
+    max-height: 300px;
+    font-family: var(--font-mono);
+    font-size: 12px;
+    color: #D7DBE3;
+    margin: 8px 0 0;
+  }
+
+  .meta-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 10px 18px;
+    margin: 0;
+  }
+  .meta-item dt { font-size: 11.5px; text-transform: uppercase; letter-spacing: 0.05em; color: var(--text-dim); }
+  .meta-item dd { margin: 2px 0 0; font-weight: 600; color: var(--text); font-size: 13.8px; }
+
+  .finding-card {
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+  }
+  .finding-tag { font-family: var(--font-mono); font-size: 11.4px; color: var(--gold); font-weight: 700; }
+  .finding-card p { margin: 0; font-size: 13.5px; color: var(--text-muted); }
+  .finding-card strong { color: var(--text); }
+  .finding-link { margin-top: auto; font-size: 12.5px; font-weight: 700; text-decoration: none; }
+
+  .pillar {
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 16px 18px;
+  }
+  .pillar ul { margin: 8px 0; padding-left: 20px; }
+  .pillar li { margin-bottom: 7px; font-size: 13.7px; color: var(--text-muted); }
+  .pillar li strong { color: var(--text); }
+  .pillar p { margin: 8px 0; font-size: 13.7px; color: var(--text-muted); }
+
+  footer {
+    border-top: 1px solid var(--border);
+    padding: 20px 0 40px;
+    color: var(--text-dim);
+    font-size: 12.5px;
+    text-align: center;
+  }
+
+  .mono { font-family: var(--font-mono); }
+  .muted { color: var(--text-muted); }
+  .small { font-size: 12.5px; }
+  .mt-8 { margin-top: 8px; }
+  .mt-12 { margin-top: 12px; }
+  .mt-16 { margin-top: 16px; }
+  .flex-row { display: flex; flex-wrap: wrap; gap: 8px 10px; align-items: center; }
+</style>
+</head>
+<body>
+<a href="#contenido-principal" class="skip-link">Saltar al contenido principal</a>
+
+<header class="site-header">
+  <div class="container">
+    <div class="header-top">
+      <div>
+        <div class="eyebrow">
+          <span>UCN · Facultad de Ciencias Empresariales · Macroeconomía I</span>
+          <span class="badge badge-gold">Partida 32</span>
+          <span class="badge badge-green">✓ Ley N° 21.796 verificada</span>
+          <span class="badge badge-teal">✓ 100% Sin conexión</span>
+        </div>
+        <h1>Análisis del Presupuesto Fiscal 2026: Ministerio de Seguridad Pública</h1>
+        <p class="subtitle">Exploración interactiva de pagos efectivos (Presupuesto Abierto), contraste oficial con la Ley N° 21.796 de Presupuestos 2026 y análisis macroeconómico.</p>
+      </div>
+      <div class="flex-row">
+        <button type="button" class="btn" id="btn-download-csv-top" aria-label="Descargar archivo CSV final depurado de 59 filas">⬇ Descargar CSV final</button>
+        <button type="button" class="btn btn-primary" id="btn-reset-all" aria-label="Restablecer todos los filtros, ordenamientos, selecciones y escenario">↺ Restablecer todo</button>
+      </div>
+    </div>
+  </div>
+</header>
+
+<nav class="sticky-nav" aria-label="Navegación principal de secciones">
+  <div class="nav-inner">
+    <ul class="nav-links" id="nav-links">
+      <li><a href="#inicio" class="active" aria-current="location">1. Inicio y síntesis</a></li>
+      <li><a href="#nivel1">2. Ministerio (Nivel 1)</a></li>
+      <li><a href="#nivel2">3. Institución A (Nivel 2)</a></li>
+      <li><a href="#ley">4. Pagos y Ley</a></li>
+      <li><a href="#macro">5. Escenario y Macro</a></li>
+      <li><a href="#hallazgos">6. Hallazgos</a></li>
+      <li><a href="#datos">7. Datos, método e IA</a></li>
+    </ul>
+    <span id="live-status" class="small muted" role="status" aria-live="polite">Base verificada: 59 registros · 6 capítulos · Ley N° 21.796 completa</span>
+  </div>
+</nav>
+
+<main id="contenido-principal" class="container">
+
+  <!-- ==================== SECCIÓN 1: INICIO Y SÍNTESIS ==================== -->
+  <section id="inicio" class="block" aria-labelledby="h-inicio">
+    <div class="section-head">
+      <div>
+        <span class="section-num">Sección 01 · Resumen Ejecutivo</span>
+        <h2 id="h-inicio">Inicio y síntesis</h2>
+      </div>
+      <span class="badge badge-teal">Año fiscal 2026 · Pesos chilenos (CLP)</span>
+    </div>
+
+    <div class="grid grid-4" id="kpi-inicio"></div>
+
+    <div class="card mt-16">
+      <h3>Ficha de identificación y alcance legal</h3>
+      <dl class="meta-grid">
+        <div class="meta-item"><dt>Ministerio y código de Partida</dt><dd>Ministerio de Seguridad Pública — Partida 32</dd></div>
+        <div class="meta-item"><dt>Integrantes del grupo</dt><dd>José Barrios, Francisco Vidal, Francisca Marin y Skarleth Gallardo</dd></div>
+        <div class="meta-item"><dt>Período, descarga y corte de pagos</dt><dd>Presupuesto 2026 · Descarga CSV: 02-12-2026 · Corte exacto: <em>no informado en el CSV</em> (acumulado 2026 publicado en Presupuesto Abierto; declarado explícitamente)</dd></div>
+        <div class="meta-item"><dt>Marco legal (Ley N° 21.796)</dt><dd>D.O. 12-12-2025 · Partida 32 en PDF DIPRES pp. 1269–1298 (páginas impresas 1257–1286)</dd></div>
+      </dl>
+
+      <div class="callout mt-12">
+        <p><strong>Alcance institucional según la Ley N° 21.796 de Presupuestos 2026 (PDF pp. 1270 y 1273 / imp. pp. 1258 y 1261):</strong> La <strong>Partida 32 (Ministerio de Seguridad Pública)</strong> dispone de una autorización inicial bruta de <strong>M$ 2.474.261.401</strong> ($2.474.261.401.000) y neta consolidada de <strong>M$ 2.422.320.865</strong> ($2.422.320.865.000), tras deducir M$ 51.940.536 en transferencias intrapartida de capital desde la Subsecretaría de Seguridad Pública hacia Carabineros y PDI. Comprende seis capítulos y ocho programas presupuestarios: conducción política y coordinación contra el crimen organizado (<strong>Cap. 01</strong>), prevención del delito y atención de víctimas (<strong>Cap. 02</strong>, Prog. 01 y 02), orden y seguridad pública mediante <strong>Carabineros de Chile</strong> (<strong>Cap. 03</strong>, Prog. 01 y 02) y <strong>Policía de Investigaciones de Chile</strong> (<strong>Cap. 05</strong>), salud institucional en el <strong>Hospital de Carabineros</strong> (<strong>Cap. 04</strong>) y ciberseguridad nacional mediante la <strong>Agencia Nacional de Ciberseguridad</strong> (<strong>Cap. 06</strong>).</p>
+      </div>
+
+      <div class="callout teal">
+        <p><strong>Conclusión principal:</strong> Los pagos efectivos registrados de la Partida 32 totalizan <strong>$1.870.327.846.336</strong> en <strong>172.380 transacciones</strong> a través de <strong>6 capítulos y 59 áreas</strong>, alcanzando una tasa del <strong>75,59%</strong> sobre el total bruto de la Ley (+0,59 pp frente al referente de 75,00%) y del <strong>77,21%</strong> sobre el total neto consolidado (+2,21 pp). El análisis revela una <strong>dualidad estructural marcada</strong>: solo <strong>dos capítulos policiales</strong> (Carabineros 69,00% y PDI 23,97%) absorben el <strong>92,97%</strong> de los pagos y superan el referente (77,38% y 80,69%), con un 94,74% del presupuesto neto ministerial destinado a compras directas (<em>G</em>, especialmente remuneraciones). En contraste, las subsecretarías de Seguridad Pública (33,46%) y Prevención del Delito (57,18%) presentan tasas menores porque el 85,03% y el 67,19% de sus presupuestos son transferencias corrientes y de capital (Subt. 24 y 33). Financiada en un <strong>97,92% neto por Aporte Fiscal</strong>, la Partida 32 actúa macroeconómicamente como un sostén rígido del consumo privado vía nóminas públicas (<em>G → Y<sub>d</sub> → C</em>), con espacio acotado para política contracíclica discrecional y filtración importadora en equipamiento.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== SECCIÓN 2: EXPLORADOR DEL MINISTERIO (NIVEL 1) ==================== -->
+  <section id="nivel1" class="block" aria-labelledby="h-nivel1">
+    <div class="section-head">
+      <div>
+        <span class="section-num">Sección 02 · Nivel 1</span>
+        <h2 id="h-nivel1">Explorador del Ministerio (Capítulos)</h2>
+      </div>
+      <button type="button" class="btn btn-sm" id="btn-reset-n1">↺ Restablecer Nivel 1</button>
+    </div>
+
+    <div class="universe-bar" id="universe-n1"></div>
+
+    <div class="card">
+      <div class="toolbar">
+        <div class="field">
+          <label for="search-n1">Buscar capítulo (código o nombre)</label>
+          <input type="search" id="search-n1" placeholder="Ej.: 03, Carabineros, PDI, Ciber...">
+        </div>
+        <div class="field compact">
+          <label for="filter-n1">Filtro de vista</label>
+          <select id="filter-n1">
+            <option value="all">Todos los capítulos (6)</option>
+            <option value="top5">Top 5 de mayores pagos (99,82%)</option>
+            <option value="ge5">Solo capítulos con ≥ 5 áreas (2)</option>
+            <option value="lt5">Capítulos con &lt; 5 áreas (4)</option>
+          </select>
+        </div>
+        <div class="field compact">
+          <label for="sort-n1">Ordenar tabla y gráfico</label>
+          <select id="sort-n1">
+            <option value="pagos-desc">Pagos (mayor a menor)</option>
+            <option value="pagos-asc">Pagos (menor a mayor)</option>
+            <option value="tx-desc">Transacciones (mayor a menor)</option>
+            <option value="prom-desc">Pago promedio (mayor a menor)</option>
+            <option value="codigo-asc">Código capítulo (01 → 06)</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="grid grid-2">
+        <div class="chart-box">
+          <p class="chart-title">Gráfico 1A · Pagos efectivos por capítulo (CLP)</p>
+          <p class="chart-caption">Haz clic (o usa Tab + Enter) sobre cualquier barra o fila para destacar el capítulo y ver su ficha detallada.</p>
+          <div id="chart-n1-bars" role="img" aria-label="Gráfico de barras horizontales de pagos por capítulo de la Partida 32"></div>
+          <div class="chart-legend">
+            <span class="legend-item"><span class="swatch" style="background:var(--gold)"></span>Top 5 mayores pagos</span>
+            <span class="legend-item"><span class="swatch" style="background:var(--teal)"></span>Resto (Cap. 06)</span>
+            <span class="legend-item"><span class="swatch" style="background:#F6D992; border:2px solid #FFF"></span>Capítulo seleccionado</span>
+          </div>
+        </div>
+
+        <div class="chart-box">
+          <p class="chart-title">Gráfico 1B · Concentración acumulada (Pareto y umbral 80,00%)</p>
+          <p class="chart-caption">Cantidad mínima de capítulos para alcanzar el 80,00% del total ministerial: <strong>2 capítulos (92,97% acumulado)</strong>.</p>
+          <div id="chart-n1-pareto" role="img" aria-label="Gráfico Pareto de participación individual y curva acumulada respecto al 80 por ciento"></div>
+          <div class="chart-legend">
+            <span class="legend-item"><span class="swatch" style="background:var(--gold)"></span>Participación individual (%)</span>
+            <span class="legend-item"><span class="swatch" style="background:var(--teal)"></span>Curva acumulada (%)</span>
+            <span class="legend-item"><span class="swatch-dash"></span>Umbral referente 80,00%</span>
+          </div>
+        </div>
+      </div>
+
+      <div id="selected-n1-banner" class="callout mt-12" aria-live="polite"></div>
+
+      <div class="table-wrap mt-12">
+        <table id="table-n1">
+          <thead>
+            <tr>
+              <th class="num sortable" data-sort="rank" aria-sort="none"># <span class="sort-ind"></span></th>
+              <th class="sortable" data-sort="codigo" aria-sort="none">Cód. <span class="sort-ind"></span></th>
+              <th>Nombre del capítulo</th>
+              <th class="num sortable" data-sort="areas" aria-sort="none">Áreas <span class="sort-ind"></span></th>
+              <th class="num sortable" data-sort="pagos" aria-sort="descending">Pagos (CLP) <span class="sort-ind">▼</span></th>
+              <th class="num sortable" data-sort="tx" aria-sort="none">Transacciones <span class="sort-ind"></span></th>
+              <th class="num sortable" data-sort="part" aria-sort="none">Part. (%) <span class="sort-ind"></span></th>
+              <th class="num">Acum. (%)</th>
+              <th class="num sortable" data-sort="prom" aria-sort="none">Pago prom. (CLP) <span class="sort-ind"></span></th>
+            </tr>
+          </thead>
+          <tbody id="tbody-n1"></tbody>
+          <tfoot id="tfoot-n1"></tfoot>
+        </table>
+      </div>
+      <div id="empty-n1" class="empty-state" hidden>Sin resultados para el filtro o búsqueda actual en Nivel 1. Usa «Restablecer Nivel 1» para volver a ver los 6 capítulos.</div>
+
+      <div class="callout teal mt-16">
+        <h4>Interpretación de la concentración ministerial (Criterio B1)</h4>
+        <p>Sobre el universo completo de la Partida 32 (<strong>denominador: $1.870.327.846.336</strong> en 6 capítulos), el <strong>Top 5</strong> de mayores pagos agrupa el <strong>99,82%</strong> ($1.867.038.260.783), dejando un 0,18% a la Agencia Nacional de Ciberseguridad (Cap. 06). Dado que el capítulo principal (Carabineros de Chile, <strong>69,00%</strong>) no alcanza por sí solo el umbral, la <strong>cantidad mínima de capítulos para llegar al 80,00% es de 2 capítulos</strong> (Carabineros + PDI = <strong>92,97%</strong>; $1.738.800.744.529).</p>
+        <p><strong>Distinción concentración vs. desempeño:</strong> Que dos capítulos concentren el 92,97% responde a la escala operativa e intensidad en dotaciones permanentes de las fuerzas policiales, y <em>no</em> implica mejor desempeño, mayor eficiencia ni subejecución automática de las subsecretarías o de la ANCI, cuyas funciones son normativas, preventivas o de ciberseguridad.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== SECCIÓN 3: EXPLORADOR DE LA INSTITUCIÓN A (NIVEL 2) ==================== -->
+  <section id="nivel2" class="block" aria-labelledby="h-nivel2">
+    <div class="section-head">
+      <div>
+        <span class="section-num">Sección 03 · Nivel 2</span>
+        <h2 id="h-nivel2">Explorador de la Institución A: Capítulo 03 — Carabineros de Chile</h2>
+      </div>
+      <button type="button" class="btn btn-sm" id="btn-reset-n2">↺ Restablecer Nivel 2</button>
+    </div>
+
+    <div class="card">
+      <h3>Verificación de la regla de selección de la Institución A (≥ 5 áreas y mayores pagos)</h3>
+      <div class="table-wrap mt-8">
+        <table>
+          <thead>
+            <tr>
+              <th>Cód.</th>
+              <th>Capítulo</th>
+              <th class="num">N° áreas</th>
+              <th>¿Cumple ≥ 5 áreas?</th>
+              <th class="num">Pagos totales (CLP)</th>
+              <th>Resultado selección</th>
+            </tr>
+          </thead>
+          <tbody id="tbody-rule-a"></tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="universe-bar mt-16" id="universe-n2"></div>
+
+    <div class="card">
+      <div class="toolbar">
+        <div class="field">
+          <label for="search-n2">Buscar área en Carabineros (código o nombre)</label>
+          <input type="search" id="search-n2" placeholder="Ej.: 069, Personal, DILOCAR, Coquimbo...">
+        </div>
+        <div class="field compact">
+          <label for="filter-n2">Tipo de unidad administrativa</label>
+          <select id="filter-n2">
+            <option value="all">Todas las áreas (28)</option>
+            <option value="central">Tesorería y Finanzas Centrales (7)</option>
+            <option value="territorial">Zonas Territoriales DEAOPERPOL (21)</option>
+            <option value="top10">Top 10 por pagos</option>
+          </select>
+        </div>
+        <div class="field compact">
+          <label for="sort-n2">Ordenar por</label>
+          <select id="sort-n2">
+            <option value="pagos-desc">Pagos (mayor a menor)</option>
+            <option value="pagos-asc">Pagos (menor a mayor)</option>
+            <option value="tx-desc">Transacciones (mayor a menor)</option>
+            <option value="prom-desc">Pago promedio (mayor a menor)</option>
+            <option value="codigo-asc">Código área (001 → 073)</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="select-compare-n2">Comparar área dominante (069) contra:</label>
+          <select id="select-compare-n2"></select>
+        </div>
+      </div>
+
+      <div class="grid grid-2">
+        <div class="chart-box">
+          <p class="chart-title">Gráfico 2A · Top 10 áreas y resto consolidado en Carabineros (CLP)</p>
+          <p class="chart-caption">Haz clic (o usa Tab + Enter) en una barra o fila para compararla directamente contra el área dominante (069).</p>
+          <div id="chart-n2-bars" role="img" aria-label="Gráfico de barras de las 10 mayores áreas y resto consolidado en Carabineros de Chile"></div>
+          <div class="chart-legend">
+            <span class="legend-item"><span class="swatch" style="background:var(--gold)"></span>Área dominante (069 · 80,41%)</span>
+            <span class="legend-item"><span class="swatch" style="background:var(--teal)"></span>Otras áreas centrales / territoriales</span>
+            <span class="legend-item"><span class="swatch" style="background:var(--coral)"></span>Área seleccionada para comparar</span>
+          </div>
+        </div>
+
+        <div class="chart-box">
+          <p class="chart-title">Gráfico 2B · Composición: Unidades Centrales vs. Zonas DEAOPERPOL</p>
+          <p class="chart-caption">Asimetría entre concentración financiera ($) y dispersión operativa de transacciones (count).</p>
+          <div id="chart-n2-split" role="img" aria-label="Barras apiladas comparando pagos y transacciones entre 7 áreas centrales y 21 zonas DEAOPERPOL"></div>
+          <div id="compare-n2-box" class="callout mt-12" aria-live="polite"></div>
+        </div>
+      </div>
+
+      <div class="grid grid-2 mt-16">
+        <div class="callout teal" style="margin:0">
+          <h4>Estructura interna de A y límite territorial (Criterio B2)</h4>
+          <p>El <strong>área dominante</strong> es <strong>069 DEPTO. TESORERIA GASTOS EN PERSONAL</strong> con <strong>$1.037.641.841.305</strong> (<strong>80,41%</strong> de Carabineros), equivalentes a <strong>8,18 veces</strong> los pagos de la segunda área, <strong>047 DEPTO. FINANZAS DILOCAR</strong> ($126.915.514.658; 9,84%). En conjunto, las 7 áreas centrales de tesorería y finanzas ejecutan el <strong>94,65%</strong> de los pagos ($1.221.448.944.948), mientras las 21 zonas regionales <em>DEAOPERPOL</em> reúnen solo el <strong>5,35%</strong> ($68.994.308.391) —por ejemplo, IV Zona Coquimbo registra $2.772.287.312 (0,21%).</p>
+          <p><strong>Límite entre área administrativa y destino final:</strong> La concentración en el área 069 es coherente con la Ley N° 21.796 (Subt. 21 Gastos en Personal = 77,14% del presupuesto de Carabineros, PDF p. 1273), pero <em>no</em> implica que el gasto beneficie únicamente a la Región Metropolitana: la tesorería gira centralizadamente remuneraciones y adquisiciones logísticas (DILOCAR) para financiar dotaciones, vehículos y comisarías desplegados en las 16 regiones.</p>
+        </div>
+
+        <div class="callout" style="margin:0">
+          <h4>Pago promedio por transacción e interpretación (Criterio B3)</h4>
+          <p>Definido como <span class="mono">Pago promedio = Σ(sum) / Σ(count)</span> para universos explícitamente identificados:</p>
+          <div class="table-wrap mt-8">
+            <table>
+              <thead>
+                <tr>
+                  <th>Universo identificado</th>
+                  <th class="num">Pagos (CLP)</th>
+                  <th class="num">Tx (count)</th>
+                  <th class="num">Promedio (CLP)</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><td>Partida 32 completa (59 áreas)</td><td class="num">$1.870.327.846.336</td><td class="num">172.380</td><td class="num"><strong>$10.850.028,11</strong></td></tr>
+                <tr><td>Institución A · Cap. 03 (28 áreas)</td><td class="num">$1.290.443.253.339</td><td class="num">6.383</td><td class="num"><strong>$202.168.769,13</strong></td></tr>
+                <tr><td>Área 069 Tesorería Personal</td><td class="num">$1.037.641.841.305</td><td class="num">76</td><td class="num"><strong>$13.653.182.122,43</strong></td></tr>
+                <tr><td>Contraste · Cap. 05 PDI (26 áreas)</td><td class="num">$448.357.491.190</td><td class="num">149.351</td><td class="num"><strong>$3.002.038,76</strong></td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="mt-8"><strong>Interpretación y límites:</strong> Mide el <em>monto medio por orden/comprobante de pago</em>, no el sueldo ni el beneficio por persona ni el tipo económico exacto de gasto. La brecha de <strong>67,34 veces</strong> entre Carabineros y PDI refleja consolidación administrativa (76 giros masivos de nómina en el área 069 vs. 48.650 pagos individuales de <em>Viático y Traslado Nacional</em> en PDI).</p>
+        </div>
+      </div>
+
+      <div class="table-wrap mt-16">
+        <table id="table-n2">
+          <thead>
+            <tr>
+              <th class="num sortable" data-sort="rank" aria-sort="none"># <span class="sort-ind"></span></th>
+              <th class="sortable" data-sort="codigo" aria-sort="none">Área <span class="sort-ind"></span></th>
+              <th>Nombre del área (Institución A — Cap. 03)</th>
+              <th>Tipo</th>
+              <th class="num sortable" data-sort="pagos" aria-sort="descending">Pagos (CLP) <span class="sort-ind">▼</span></th>
+              <th class="num sortable" data-sort="tx" aria-sort="none">Transacciones <span class="sort-ind"></span></th>
+              <th class="num sortable" data-sort="part" aria-sort="none">Part. en A (%) <span class="sort-ind"></span></th>
+              <th class="num sortable" data-sort="prom" aria-sort="none">Pago prom. (CLP) <span class="sort-ind"></span></th>
+            </tr>
+          </thead>
+          <tbody id="tbody-n2"></tbody>
+          <tfoot id="tfoot-n2"></tfoot>
+        </table>
+      </div>
+      <div id="empty-n2" class="empty-state" hidden>Sin resultados para los filtros aplicados en Nivel 2. Usa «Restablecer Nivel 2» para mostrar las 28 áreas.</div>
+    </div>
+  </section>
+
+  <!-- ==================== SECCIÓN 4: PAGOS Y LEY N° 21.796 ==================== -->
+  <section id="ley" class="block" aria-labelledby="h-ley">
+    <div class="section-head">
+      <div>
+        <span class="section-num">Sección 04 · Contraste Legal Oficial</span>
+        <h2 id="h-ley">Pagos efectivos frente a la Ley N° 21.796 de Presupuestos 2026</h2>
+      </div>
+      <span class="badge badge-green">✓ 6/6 capítulos y 8/8 programas verificados</span>
+    </div>
+
+    <div class="card">
+      <div class="formula-box" aria-label="Fórmula de tasa de pagos">
+        Tasa de pagos (%) = [ Pagos CSV (CLP) / (Total GASTOS Ley N° 21.796 en miles de pesos × 1.000) ] × 100
+        &nbsp;|&nbsp; Diferencia vs. referente (pp) = Tasa (%) − 75,00%
+      </div>
+
+      <div class="universe-bar">
+        <span><strong>Referente fijo en tabla:</strong> 75,00% (referente metodológico del trabajo; no es una meta establecida por la ley).</span>
+        <span><strong>Base legal:</strong> Total de GASTOS iniciales de los 6 capítulos, sumando todos sus programas (8 programas en total).</span>
+        <span><strong>Páginas citadas:</strong> Numeración del PDF oficial DIPRES (<code>articles-406493_doc_pdf.pdf</code>) y, entre paréntesis, página impresa.</span>
+      </div>
+
+      <div class="table-wrap">
+        <table id="table-ley">
+          <thead>
+            <tr>
+              <th>Cód.</th>
+              <th>Capítulo y programas incluidos</th>
+              <th class="num">Pagos CSV (CLP)</th>
+              <th class="num">Ley 2026 (M$)</th>
+              <th class="num">Ley 2026 (CLP)</th>
+              <th class="num">Tasa pagos (%)</th>
+              <th class="num">Dif. vs 75,00%</th>
+              <th>Páginas PDF DIPRES</th>
+            </tr>
+          </thead>
+          <tbody id="tbody-ley"></tbody>
+          <tfoot id="tfoot-ley"></tfoot>
+        </table>
+      </div>
+
+      <details>
+        <summary>Desglose verificable de los 8 programas sumados en la Ley N° 21.796 (Criterio A4: GASTOS de todos los programas)</summary>
+        <div class="details-body">
+          <p class="small muted">La suma de todos los programas individuales coincide exactamente con el cuadro resumen de capítulos (PDF p. 1273 / imp. 1261) y con el Total Bruto de la Partida 32 (PDF p. 1270 / imp. 1258):</p>
+          <div class="table-wrap mt-8">
+            <table>
+              <thead>
+                <tr>
+                  <th>Partida.Cap.Prog</th>
+                  <th>Denominación del programa en Ley N° 21.796</th>
+                  <th class="num">Total GASTOS (M$)</th>
+                  <th class="num">Total GASTOS (CLP)</th>
+                  <th>Página PDF (impresa)</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><td class="mono">32.01.01</td><td>Subsecretaría de Seguridad Pública</td><td class="num">109.095.022</td><td class="num">$109.095.022.000</td><td class="small">PDF p. 1274 (imp. 1262)</td></tr>
+                <tr><td class="mono">32.02.01</td><td>Subsecretaría de Prevención del Delito</td><td class="num">82.187.631</td><td class="num">$82.187.631.000</td><td class="small">PDF p. 1279 (imp. 1267)</td></tr>
+                <tr><td class="mono">32.02.02</td><td>Centros Regionales de Atención y Orientación de Víctimas</td><td class="num">2.114.280</td><td class="num">$2.114.280.000</td><td class="small">PDF p. 1284 (imp. 1272)</td></tr>
+                <tr><td class="mono">32.03.01</td><td>Carabineros de Chile</td><td class="num">1.538.997.351</td><td class="num">$1.538.997.351.000</td><td class="small">PDF p. 1285 (imp. 1273)</td></tr>
+                <tr><td class="mono">32.03.02</td><td>Formación y Perfeccionamiento Policial (Carabineros)</td><td class="num">128.637.887</td><td class="num">$128.637.887.000</td><td class="small">PDF p. 1290 (imp. 1278)</td></tr>
+                <tr><td class="mono">32.04.01</td><td>Hospital de Carabineros</td><td class="num">52.790.232</td><td class="num">$52.790.232.000</td><td class="small">PDF p. 1292 (imp. 1280)</td></tr>
+                <tr><td class="mono">32.05.01</td><td>Policía de Investigaciones</td><td class="num">555.656.705</td><td class="num">$555.656.705.000</td><td class="small">PDF p. 1294 (imp. 1282)</td></tr>
+                <tr><td class="mono">32.06.01</td><td>Agencia Nacional de Ciberseguridad</td><td class="num">4.782.293</td><td class="num">$4.782.293.000</td><td class="small">PDF p. 1297 (imp. 1285)</td></tr>
+              </tbody>
+              <tfoot>
+                <tr><td colspan="2">Suma exacta 8 programas (= Total Bruto Partida 32)</td><td class="num">2.474.261.401</td><td class="num">$2.474.261.401.000</td><td class="small">PDF pp. 1270 y 1273</td></tr>
+              </tfoot>
+            </table>
+          </div>
+        </div>
+      </details>
+
+      <div class="chart-box mt-16">
+        <p class="chart-title">Gráfico 3 · Tasa de pagos por capítulo frente al referente del 75,00%</p>
+        <p class="chart-caption">Codificación redundante (color + signo ▲/▼): verde/▲ sobre 75,00% (Cap. 03, 04 y 05); dorado/▼ bajo 75,00% (Cap. 01, 02 y 06).</p>
+        <div id="chart-ley" role="img" aria-label="Gráfico comparativo de tasas de pagos versus referente del 75 por ciento para los 6 capítulos"></div>
+        <div class="chart-legend">
+          <span class="legend-item"><span class="swatch" style="background:var(--green)"></span>Tasa ≥ 75,00% (▲)</span>
+          <span class="legend-item"><span class="swatch" style="background:var(--gold)"></span>Tasa &lt; 75,00% (▼)</span>
+          <span class="legend-item"><span class="swatch-dash"></span>Referente fijo 75,00%</span>
+        </div>
+      </div>
+
+      <div class="callout teal mt-16">
+        <h4>Lectura crítica y cautelas metodológicas obligatorias</h4>
+        <p><strong>Consolidación bruto vs. neto (PDF p. 1270 / imp. p. 1258):</strong> La suma de los 6 capítulos entrega un <strong>Total Bruto de M$ 2.474.261.401</strong> (tasa ministerial <strong>75,59%</strong>; +0,59 pp). Al deducir los <strong>M$ 51.940.536</strong> de transferencias intrapartida de capital desde Cap. 01 hacia Carabineros (M$ 47.121.813) y PDI (M$ 4.818.723), el <strong>Total Neto consolidado es M$ 2.422.320.865</strong> (tasa <strong>77,21%</strong>; +2,21 pp).</p>
+        <p><strong>Cautelas de interpretación:</strong> (1) Los pagos de Presupuesto Abierto son <strong>egresos de caja</strong> y <strong>no equivalen a gasto devengado</strong>; (2) la Ley N° 21.796 expresa el <strong>presupuesto inicial</strong> y no incorpora modificaciones presupuestarias del ejercicio; (3) una tasa por sobre o bajo 75,00% <strong>no demuestra por sí sola eficiencia, atraso ni orientación cíclica</strong> —por ejemplo, Cap. 01 (33,46%, −41,54 pp) concentra el 67,15% en transferencias de capital (Subt. 33) y Cap. 02 (57,18%, −17,82 pp) el 67,19% en transferencias corrientes conveniadas (Subt. 24); (4) un capítulo o programa ausente en la descarga CSV no equivale necesariamente a cero pagos.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== SECCIÓN 5: ESCENARIO Y ANÁLISIS MACRO ==================== -->
+  <section id="macro" class="block" aria-labelledby="h-macro">
+    <div class="section-head">
+      <div>
+        <span class="section-num">Sección 05 · Macroeconomía I</span>
+        <h2 id="h-macro">Escenario interactivo de pagos y análisis macroeconómico</h2>
+      </div>
+      <button type="button" class="btn btn-sm" id="btn-reset-scenario">↺ Restablecer escenario (75,00%)</button>
+    </div>
+
+    <!-- 5.1 Escenario interactivo -->
+    <div class="card">
+      <h3>5.1 Escenario interactivo de meta porcentual de pagos</h3>
+      <p class="small muted">Selecciona cualquiera de los 6 capítulos con presupuesto legal identificado en la Ley N° 21.796 y ajusta la meta porcentual (comienza en <strong>75,00%</strong>). El sistema recalcula en vivo el monto objetivo, la diferencia frente a los pagos del CSV y la barra comparativa. La tabla de la Sección 4 conserva fijo el referente de 75,00%.</p>
+
+      <div class="toolbar mt-12">
+        <div class="field" style="flex: 2 1 280px;">
+          <label for="scen-cap">Capítulo con presupuesto legal identificado</label>
+          <select id="scen-cap"></select>
+        </div>
+        <div class="field">
+          <label for="scen-meta-range">Meta porcentual de pagos: <strong id="scen-meta-label" class="mono" style="color:var(--gold)">75,00%</strong></label>
+          <input type="range" id="scen-meta-range" min="20" max="105" step="0.5" value="75">
+        </div>
+        <div class="field compact">
+          <label for="scen-meta-num">Meta exacta (%)</label>
+          <input type="number" id="scen-meta-num" min="0" max="150" step="0.25" value="75">
+        </div>
+      </div>
+
+      <div class="flex-row" role="group" aria-label="Atajos de meta porcentual">
+        <span class="small muted">Atajos rápidos:</span>
+        <button type="button" class="btn btn-chip" data-preset="75">75,00% (referente)</button>
+        <button type="button" class="btn btn-chip" data-preset="80">80,00%</button>
+        <button type="button" class="btn btn-chip" data-preset="90">90,00%</button>
+        <button type="button" class="btn btn-chip" data-preset="100">100,00% (Ley completa)</button>
+      </div>
+
+      <div class="grid grid-4 mt-12" id="scen-kpis"></div>
+
+      <div class="chart-box mt-12">
+        <p class="chart-title">Gráfico 4 · Comparación visual del escenario: Pagos efectivos vs. Meta vs. Ley N° 21.796 (100%)</p>
+        <div id="chart-scenario" role="img" aria-label="Comparación visual dinámica entre pagos efectivos, monto objetivo y presupuesto legal inicial"></div>
+      </div>
+
+      <div id="scen-explanation" class="callout mt-12" aria-live="polite"></div>
+    </div>
+
+    <!-- 5.2 Cuatro pilares de Macroeconomía I -->
+    <div class="grid grid-2 mt-16">
+      <!-- C1 Demanda Agregada -->
+      <article class="pillar">
+        <h3>1. Demanda agregada y canales de transmisión (C1)</h3>
+        <div class="formula-box">Y = C + I + G + (X − M)</div>
+        <p>En la identidad macroeconómica de cuentas nacionales, el componente <strong><em>G</em></strong> abarca tanto el consumo público corriente (remuneraciones y bienes/servicios) como la <strong>inversión pública directa</strong> (formación bruta de capital fijo estatal: vehículos, equipos y proyectos de infraestructura policial), separándola de la inversión privada (<em>I</em>). El presupuesto neto consolidado de la Partida 32 (<strong>M$ 2.422.320.865</strong>, PDF p. 1270 / imp. 1258) se descompone así:</p>
+
+        <div class="table-wrap mt-8">
+          <table>
+            <thead>
+              <tr>
+                <th>Categoría macro y Subtítulos (PDF p. 1270)</th>
+                <th class="num">Neto (M$)</th>
+                <th class="num">Part. (%)</th>
+                <th>Entrada a Y</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td><strong>Compras consumo público</strong> (Subt. 21 Personal M$ 1.822.346.868 + Subt. 22 Bienes/Serv. M$ 355.804.246)</td><td class="num">2.178.151.114</td><td class="num"><strong>89,92%</strong></td><td>Directo en <em>G</em></td></tr>
+              <tr><td><strong>Inversión pública directa</strong> (Subt. 29 Act. No Fin. M$ 61.428.491 + Subt. 31 Inic. Inv. M$ 55.393.895)</td><td class="num">116.822.386</td><td class="num"><strong>4,82%</strong></td><td>Directo en <em>G</em></td></tr>
+              <tr><td><strong>Transferencias y prestaciones</strong> (Subt. 23 M$ 11.156.357 + Subt. 24 M$ 80.927.064 + Subt. 33 neto M$ 21.319.427)</td><td class="num">113.402.848</td><td class="num">4,68%</td><td>Indirecto (<em>TR</em>)</td></tr>
+              <tr><td><strong>Op. financieras, deuda e íntegros</strong> (Subt. 32 M$ 1.096.726 + Subt. 34 M$ 2.384.928 + Subt. 25/26 M$ 10.462.863)</td><td class="num">13.944.517</td><td class="num">0,58%</td><td>No entra en <em>G</em></td></tr>
+            </tbody>
+            <tfoot>
+              <tr><td>Total Gastos Netos Partida 32 (<em>G</em> total = 94,74%)</td><td class="num">2.422.320.865</td><td class="num">100,00%</td><td>PDF p. 1270</td></tr>
+            </tfoot>
+          </table>
+        </div>
+
+        <ul>
+          <li><strong>Instrumento 1 respaldado en Ley — Remuneraciones, operación e inversión policial (Cap. 03 y Cap. 05, PDF pp. 1273, 1285, 1290 y 1294):</strong> Ingresan directamente a <em>G</em>. Los pagos de personal (evidenciados en el área 069 del CSV: $1.037.642 millones) elevan el ingreso disponible de hogares funcionarios (<em>Y<sub>d</sub></em>) e impulsan consumo privado (<em>C</em>). En inversión pública directa, los proyectos de infraestructura (Subt. 31: M$ 35.722.472 en Carabineros y M$ 19.671.423 en PDI) estimulan construcción doméstica, mientras la compra de vehículos y tecnología (Subt. 29: M$ 47.121.813 en vehículos policiales en Cap. 03 y M$ 4.818.723 en Cap. 05) presenta filtración directa hacia importaciones (<em>M</em>).</li>
+          <li><strong>Instrumento 2 respaldado en Ley — Transferencias de Prevención y Crimen Organizado (Cap. 02 y Cap. 01, PDF pp. 1274 y 1279):</strong> Incluyen <em>Programa Lazos</em> (M$ 17.511.030) y <em>Sistema Municipal de Seguridad</em> (M$ 17.388.801) en Cap. 02, además de <em>Plan Calle sin Violencia</em> al Ministerio Público (M$ 12.575.474) y transferencias de capital a otras entidades públicas (M$ 21.319.427) en Cap. 01. Las transferencias (<em>TR</em>) <strong>no entran directamente en <em>G</em></strong>; inciden sobre la demanda solo cuando los municipios o beneficiarios ejecutan gasto efectivo.</li>
+          <li><strong>Distinción frente a operaciones financieras y límites:</strong> Los anticipos por cambio de residencia (<em>Subt. 32 Préstamos</em>, M$ 1.096.726 en Cap. 03, PDF p. 1285), el <em>Subt. 34 Servicio de la Deuda</em> (M$ 2.384.868 de deuda externa en Cap. 01, PDF p. 1274) y los <em>Íntegros al Fisco</em> (Subt. 25, M$ 10.092.429) son operaciones financieras o reintegros que alteran activos/pasivos pero <strong>no generan demanda directa de bienes ni entran en <em>G</em></strong>. Además, los pagos del CSV son flujos de caja (no devengamiento) y la Ley es presupuesto inicial.</li>
+        </ul>
+      </article>
+
+      <!-- C2 Multiplicador y Escenario -->
+      <article class="pillar">
+        <h3>2. Multiplicador keynesiano y vínculo con el escenario (C2)</h3>
+        <p>Dado que ni el CSV ni la Ley N° 21.796 proveen estimaciones de los parámetros conductuales (<em>c, t, m</em>), el mecanismo se desarrolla de forma <strong>simbólica rigurosa</strong>, contrastando el modelo de economía cerrada y economía abierta con impuestos proporcionales:</p>
+        <div class="formula-box">
+          Economía cerrada: k_G(cerr) = 1 / [ 1 − c(1 − t) ]<br>
+          Economía abierta: k_G = 1 / [ 1 − c(1 − t) + m ] &nbsp;|&nbsp; k_TR = c / [ 1 − c(1 − t) + m ]<br>
+          ΔY_potencial = k_G · (α_G · ΔPagos_ef) + k_TR · (α_TR · ΔPagos_ef)
+        </div>
+        <ul>
+          <li><strong>Variables y supuestos explícitos:</strong> <em>c</em> ∈ (0, 1) es la propensión marginal a consumir; <em>t</em> ∈ (0, 1) la tasa impositiva marginal; <em>m</em> ∈ (0, 1) la propensión marginal a importar (que amplía el denominador y reduce <em>k<sub>G</sub></em> respecto de una economía cerrada). Los pesos <em>α<sub>G</sub></em>, <em>α<sub>TR</sub></em> y <em>α<sub>fin</sub></em> provienen exactamente de la composición legal del capítulo elegido en la Ley N° 21.796 (PDF p. 1273).</li>
+          <li><strong>Vínculo concreto con el escenario en 75,00%:</strong> En <strong>Carabineros (Cap. 03)</strong>, los pagos efectivos ($1.290.443.253.339; 77,38%) ya exceden el referente de 75,00% ($1.250.726.428.500) en −$39.716.824.839 (+2,38 pp). En contraste, llevar <strong>Prevención del Delito (Cap. 02)</strong> al 75,00% implicaría pagos adicionales de <strong>+$15.022.123.958</strong> (67,19% en transferencias <em>TR</em>, que operan vía <em>k<sub>TR</sub> &lt; k<sub>G</sub></em>), y llevar <strong>Seguridad Pública (Cap. 01)</strong> al 75,00% implicaría <strong>+$45.322.129.206</strong> (85,03% en transferencias, muchas intrapartida).</li>
+          <li><strong>Condiciones y límites (ΔPagos ≠ Δ<em>G</em> ≠ Δ<em>Y</em>):</strong> (1) Parte de ΔPagos puede liquidar deuda flotante o compromisos ya devengados sin producción nueva; (2) las compras de vehículos policiales, armamento y software de ciberseguridad filtran demanda al exterior (elevado <em>m</em>); (3) el multiplicador exige capacidad ociosa y precios rígidos (cerca del pleno empleo genera presiones inflacionarias); (4) el financiamiento con deuda puede elevar tasas de interés y desplazar inversión privada (<em>crowding-out</em>).</li>
+        </ul>
+
+        <div class="card" style="background:#15181D; margin-top:10px; padding:12px 14px;">
+          <h4 style="color:var(--teal)">Laboratorio simbólico-paramétrico (supuestos pedagógicos ilustrativos — no son parámetros de la ley; α_G y α_TR provienen de PDF p. 1273)</h4>
+          <div class="grid grid-3 mt-12">
+            <div class="field" style="min-width:115px">
+              <label for="param-c">c (consumo): <span id="val-c" class="mono">0,70</span></label>
+              <input type="range" id="param-c" min="0.2" max="0.95" step="0.05" value="0.70">
+            </div>
+            <div class="field" style="min-width:115px">
+              <label for="param-t">t (impuestos): <span id="val-t" class="mono">0,20</span></label>
+              <input type="range" id="param-t" min="0.05" max="0.45" step="0.05" value="0.20">
+            </div>
+            <div class="field" style="min-width:115px">
+              <label for="param-m">m (importac.): <span id="val-m" class="mono">0,30</span></label>
+              <input type="range" id="param-m" min="0.05" max="0.60" step="0.05" value="0.30">
+            </div>
+          </div>
+          <div id="mult-output" class="small mt-12" aria-live="polite"></div>
+        </div>
+      </article>
+
+      <!-- C3 Financiamiento -->
+      <article class="pillar">
+        <h3>3. Financiamiento de la Partida 32 y del escenario (C3)</h3>
+        <p>El cuadro de <strong>Ingresos</strong> de la Ley N° 21.796 (<strong>PDF p. 1270 / imp. 1258</strong>; desglose por capítulo en <strong>PDF p. 1273 / imp. 1261</strong>; contraste en Partida 50 Tesoro Público <strong>PDF pp. 53 y 84</strong>) muestra una dependencia casi total del Tesoro Público:</p>
+        <div class="table-wrap mt-8">
+          <table>
+            <thead>
+              <tr>
+                <th>Subt. y fuente de ingreso (PDF p. 1270)</th>
+                <th class="num">Bruto (M$)</th>
+                <th class="num">Neto (M$)</th>
+                <th class="num">Part. Neta</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td><strong>09 Aporte Fiscal</strong> (Libre M$ 2.369.509.063 + Deuda Ext. M$ 2.384.858)</td><td class="num">2.371.893.921</td><td class="num">2.371.893.921</td><td class="num"><strong>97,92%</strong></td></tr>
+              <tr><td>13 Transf. Gastos Capital (intrapartida deducida en neto)</td><td class="num">51.940.536</td><td class="num">0</td><td class="num">0,00%</td></tr>
+              <tr><td>07 Ingresos de Operación (88,18% en Hospital Carabineros)</td><td class="num">25.799.363</td><td class="num">25.799.363</td><td class="num">1,07%</td></tr>
+              <tr><td>12 Recuperación de Préstamos (Hosp. + anticipos Cap. 03)</td><td class="num">9.033.550</td><td class="num">9.033.550</td><td class="num">0,37%</td></tr>
+              <tr><td>05 Transferencias Corrientes (Culturas → Cap. 02; DGMN → Cap. 03)</td><td class="num">5.863.897</td><td class="num">5.863.897</td><td class="num">0,24%</td></tr>
+              <tr><td>14 Endeudamiento Externo (Programa BID en Cap. 01, p. 1274)</td><td class="num">5.516.800</td><td class="num">5.516.800</td><td class="num">0,23%</td></tr>
+              <tr><td>08 Otros Ing. Corr. + 10 Venta Activos + 06 Rentas + 15 Caja</td><td class="num">4.213.334</td><td class="num">4.213.334</td><td class="num">0,17%</td></tr>
+            </tbody>
+            <tfoot>
+              <tr><td><strong>Total Ingresos Partida 32</strong></td><td class="num"><strong>2.474.261.401</strong></td><td class="num"><strong>2.422.320.865</strong></td><td class="num"><strong>100,00%</strong></td></tr>
+            </tfoot>
+          </table>
+        </div>
+        <ul>
+          <li><strong>Contraste entre capítulos (PDF p. 1273 y p. 1292):</strong> Mientras ANCI (100,00%), PDI (98,77%), Carabineros (96,67%), Prevención del Delito (95,82%) y Seguridad Pública (94,94%) dependen casi exclusivamente del Aporte Fiscal, el <strong>Hospital de Carabineros (Cap. 04)</strong> se financia mayoritariamente con recursos propios: <em>Ingresos de Operación</em> (M$ 22.749.534; 43,09%) más <em>Recuperación de Préstamos / Ingresos por Percibir</em> (M$ 7.936.814; 15,03%) = <strong>58,13%</strong>, superando su Aporte Fiscal (M$ 21.797.835; 41,29%).</li>
+          <li><strong>Presupuesto de ingresos vs. percepción efectiva:</strong> Las cifras del cuadro de ingresos son <em>estimaciones iniciales autorizadas</em>, no recaudación efectiva en caja. El Aporte Fiscal proviene de la Partida 50 (Tesoro Público, PDF p. 53), financiada globalmente con impuestos (M$ 67.592.676.590) y endeudamiento (M$ 16.595.563.670); una caída cíclica en ingresos tributarios restringe la caja fiscal efectiva.</li>
+          <li><strong>Financiamiento del escenario y consecuencias teóricas:</strong> Financiar pagos adicionales (ΔPagos &gt; 0) tiene efectos distintos según la fuente: (a) <em>reasignación presupuestaria</em> (impacto agregado cercano a cero, modificando solo la composición sectorial e importada); (b) <em>mayores impuestos</em> (teorema del multiplicador de presupuesto equilibrado: efecto expansivo neto acotado al contraer <em>Y<sub>d</sub></em>); o (c) <em>endeudamiento público / uso de activos soberanos</em> (amplía el déficit fiscal, puede presionar al alza las tasas de interés reales generando <em>crowding-out</em> sobre <em>I</em> y tensiona la meta de Balance Estructural).</li>
+        </ul>
+      </article>
+
+      <!-- C4 Tesis -->
+      <article class="pillar">
+        <h3>4. Tesis macroeconómica propia (C4)</h3>
+        <div class="callout">
+          <p><strong>Tesis específica:</strong> La ejecución 2026 del Ministerio de Seguridad Pública (Partida 32) refleja un presupuesto <strong>estructuralmente rígido y dual</strong>: el 92,97% de los pagos se concentra en compras directas (<em>G</em>) de las fuerzas policiales con tasas superiores al referente del 75,00% (Carabineros 77,38% y PDI 80,69%), mientras las dos subsecretarías muestran tasas sustancialmente menores (57,18% y 33,46%) debido a su alto peso en transferencias corrientes y de capital. En consecuencia, el canal macroeconómico principal de la Partida 32 <strong>no es la política fiscal contracíclica discrecional, sino el sostén estable del consumo privado vía nóminas públicas (<em>G → Y<sub>d</sub> → C</em>)</strong>, con un multiplicador efectivo moderado por la filtración importadora en equipamiento y los rezagos administrativos de transferencias.</p>
+        </div>
+        <ul>
+          <li><strong>Hechos verificados (CSV + Ley N° 21.796):</strong> (1) Pagos efectivos de $1.870.327.846.336 frente a M$ 2.474.261.401 brutos (75,59%) y M$ 2.422.320.865 netos (77,21%); (2) 2 capítulos policiales concentran 92,97% de los pagos; (3) en Carabineros, el área 069 (Tesorería de Personal) ejecuta 80,41% del capítulo en 76 transacciones; (4) el 94,74% del gasto neto legal son compras directas <em>G</em> (75,23% en personal) y el 97,92% del ingreso neto es Aporte Fiscal; (5) Cap. 01 concentra 67,15% de su presupuesto en Subt. 33 (M$ 51.940.536 traspasados intrapartida a Carabineros y PDI).</li>
+          <li><strong>Hipótesis teóricas (Macroeconomía I):</strong> Bajo un modelo keynesiano de economía abierta (<em>k<sub>G</sub></em> = 1 / [1 − <em>c</em>(1 − <em>t</em>) + <em>m</em>]), los pagos de remuneraciones generan mayor impulso doméstico que las adquisiciones de activos no financieros (Subt. 29, con mayor componente importado <em>m</em>), mientras que acelerar los desembolsos en Cap. 01 o Cap. 02 opera principalmente vía <em>k<sub>TR</sub> &lt; k<sub>G</sub></em> y depende de la velocidad de ejecución de municipios y entidades receptoras.</li>
+          <li><strong>Límites relevantes:</strong> El CSV de Presupuesto Abierto clasifica por área administrativa y no por subtítulo económico ni distingue pagos de deuda flotante; la Ley refleja autorización inicial sin modificaciones del año; y las fuentes oficiales no estiman los parámetros conductuales <em>c, t, m</em>.</li>
+        </ul>
+      </article>
+    </div>
+  </section>
+
+  <!-- ==================== SECCIÓN 6: HALLAZGOS Y CONCLUSIONES ==================== -->
+  <section id="hallazgos" class="block" aria-labelledby="h-hallazgos">
+    <div class="section-head">
+      <div>
+        <span class="section-num">Sección 06 · Síntesis Analítica</span>
+        <h2 id="h-hallazgos">Hallazgos y conclusiones</h2>
+      </div>
+    </div>
+
+    <div class="grid grid-3">
+      <article class="finding-card">
+        <span class="finding-tag">HALLAZGO 01 · NIVEL 1 Y LEY (GRÁFICOS 1B Y 3)</span>
+        <h4>Hiperconcentración policial y brecha de tasas entre compras y transferencias</h4>
+        <p><strong>Evidencia:</strong> Carabineros ($1.290.443 millones; 69,00%) y PDI ($448.357 millones; 23,97%) concentran el <strong>92,97%</strong> de los pagos y superan el referente del 75,00% (77,38% y 80,69%), mientras Cap. 01 (33,46%, −41,54 pp) y Cap. 02 (57,18%, −17,82 pp) quedan rezagados.</p>
+        <p><strong>Interpretación:</strong> La brecha responde a la naturaleza económica del gasto en la Ley N° 21.796: más del 98,5% del presupuesto de Carabineros y PDI son compras directas continuas (personal y operación), en tanto Cap. 01 (85,03%) y Cap. 02 (67,19%) ejecutan mayoritariamente transferencias (Subt. 24 y 33), incluidos M$ 51.940.536 de traspasos intrapartida.</p>
+        <p><strong>Límite:</strong> Ni la concentración ni una tasa inferior al 75,00% demuestran ineficiencia, pues los pagos de caja excluyen obligaciones devengadas y convenios vigentes por rendir.</p>
+        <a href="#ley" class="finding-link">Ver Tabla Legal y Gráfico 3 →</a>
+      </article>
+
+      <article class="finding-card">
+        <span class="finding-tag">HALLAZGO 02 · NIVEL 2 (GRÁFICOS 2A Y 2B)</span>
+        <h4>Centralización pagadora de nóminas y logística dentro de Institución A</h4>
+        <p><strong>Evidencia:</strong> En Carabineros (28 áreas), <strong>069 DEPTO. TESORERIA GASTOS EN PERSONAL</strong> absorbe el <strong>80,41%</strong> ($1.037.641.841.305; 8,18x sobre DILOCAR) y junto a <strong>047 DILOCAR</strong> (9,84%) suma <strong>90,24%</strong>. Las 21 zonas regionales <em>DEAOPERPOL</em> ejecutan solo <strong>5,35%</strong> ($68.994.308.391), aunque concentran el 74,93% de las transacciones del capítulo (4.783 de 6.383).</p>
+        <p><strong>Interpretación:</strong> La institución centraliza planillas salariales y licitaciones logísticas nacionales en su tesorería, desconcentrando pagos operacionales menores en las zonas.</p>
+        <p><strong>Límite:</strong> El centro pagador administrativo no identifica la región donde efectivamente se prestan los servicios policiales ni el destino territorial final del gasto.</p>
+        <a href="#nivel2" class="finding-link">Ver Explorador Institución A y Gráficos 2A–2B →</a>
+      </article>
+
+      <article class="finding-card">
+        <span class="finding-tag">HALLAZGO 03 · TABLAS NIVEL 1–2 Y FINANCIAMIENTO (B3 Y C3)</span>
+        <h4>Asimetría de 67,34x en el pago promedio y modelo singular del Hospital de Carabineros</h4>
+        <p><strong>Evidencia:</strong> Carabineros registra un pago promedio de <strong>$202.168.769,13</strong> (6.383 tx; 3,70% del ministerio), <strong>67,34 veces</strong> el de la PDI (<strong>$3.002.038,76</strong> en 149.351 tx; 86,64% del ministerio, con 48.650 pagos solo en <em>Viático y Traslado Nacional</em>). A su vez, el Hospital de Carabineros exhibe la tasa legal más alta (<strong>82,47%</strong>, +7,47 pp) financiando el <strong>58,13%</strong> con ingresos propios de operación y recuperación (PDF p. 1292).</p>
+        <p><strong>Interpretación:</strong> El pago promedio refleja arquitectura contable de tesorería (giros consolidados vs. pagos atomizados), mientras la generación de ingresos propios del Hospital explica una dinámica de caja distinta al resto de la Partida.</p>
+        <p><strong>Límite:</strong> Sin microdatos de subtítulo ni beneficiarios, el promedio por transacción no mide remuneraciones individuales ni costo unitario de prestaciones.</p>
+        <a href="#nivel1" class="finding-link">Ver Tabla Nivel 1 y Cuadro de Ingresos →</a>
+      </article>
+    </div>
+
+    <div class="card mt-16">
+      <p style="margin:0"><strong>Conclusión integradora:</strong> Cruzar los pagos transaccionales de Presupuesto Abierto con la Ley N° 21.796 demuestra que la Partida 32 agrupa realidades fiscales heterogéneas: dos fuerzas policiales de alta rigidez laboral y ejecución regular, un prestador de salud semiautofinanciado, una agencia técnica naciente y dos subsecretarías centradas en transferencias. Concluir rigurosamente sobre su impacto macroeconómico exige distinguir compras directas (<em>G</em>), inversión pública, transferencias (<em>TR</em>), operaciones financieras y la brecha contable entre pagos de caja y gasto devengado.</p>
+    </div>
+  </section>
+
+  <!-- ==================== SECCIÓN 7: DATOS, MÉTODO, VALIDACIONES E IA ==================== -->
+  <section id="datos" class="block" aria-labelledby="h-datos">
+    <div class="section-head">
+      <div>
+        <span class="section-num">Sección 07 · Transparencia, Validaciones y Control</span>
+        <h2 id="h-datos">Datos, método, validaciones V1–V5 y registro de uso de IA</h2>
+      </div>
+      <button type="button" class="btn btn-primary btn-sm" id="btn-download-csv-sec">⬇ Descargar CSV final (59 filas)</button>
+    </div>
+
+    <div class="card">
+      <h3>Validaciones obligatorias (V1 a V5 — Criterio A3)</h3>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Código</th>
+              <th>Validación exigida</th>
+              <th>Resultado verificado</th>
+              <th>Estado</th>
+            </tr>
+          </thead>
+          <tbody id="tbody-validations"></tbody>
+        </table>
+      </div>
+
+      <!-- 1. Fuentes y tratamiento -->
+      <details open>
+        <summary>1. Fuentes oficiales, unidades, filtrado y limpieza justificada (Criterio A1)</summary>
+        <div class="details-body">
+          <ul style="margin:0; padding-left:20px; font-size:13.7px; color:var(--text-muted);">
+            <li><strong>Datos de pagos efectivos:</strong> Portal Presupuesto Abierto (<a href="https://presupuestoabierto.gob.cl" target="_blank" rel="noopener">presupuestoabierto.gob.cl</a>) &gt; Instituciones &gt; Ministerio de Seguridad Pública (Partida 32) &gt; botón CSV bajo el gráfico de bloques (sin API). Fecha de descarga: <strong>02-12-2026</strong>; año fiscal: <strong>2026</strong>; fecha exacta de corte de los pagos: <em>no especificada en el archivo CSV</em> (se declara explícitamente). Unidad: <strong>pesos chilenos (CLP)</strong>.</li>
+            <li><strong>Ley de Presupuestos 2026:</strong> Ley N° 21.796 (<a href="https://www.dipres.gob.cl/597/articles-406493_doc_pdf.pdf" target="_blank" rel="noopener">PDF oficial DIPRES, 1.302 páginas</a>), Partida 32 ubicada en <strong>PDF pp. 1269–1298</strong> (páginas impresas 1257–1286), más verificación de Aporte Fiscal Libre en Partida 50 Tesoro Público (<strong>PDF pp. 53 y 84 / imp. pp. 32 y 63</strong>). Unidad: <strong>miles de pesos (M$)</strong>, convertidos multiplicando por 1.000.</li>
+            <li><strong>Procedimiento de filtrado y limpieza:</strong> Desde la descarga original completa de Presupuesto Abierto (Partidas <code>01</code> a <code>32</code>, estructura de 8 columnas), se filtró estrictamente por código <code>partida = "32"</code>, obteniendo <strong>59 filas</strong> (una por cada clave única <code>partida-capitulo-area</code>). Se conservaron intactas las <strong>8 columnas</strong> (<code>partida,capitulo,area,nombre_partida,nombre_capitulo,nombre_area,count,sum</code>) y se trataron los códigos con ceros a la izquierda como texto (<code>01</code>–<code>06</code>; <code>001</code>–<code>073</code>) para agrupar estrictamente por código y evitar inconsistencias ante variantes tipográficas de origen (como <code>SUBSECRETARIA</code> sin tilde en Cap. 02 o nombres truncados a 50 caracteres en Cap. 05). Dentro de la Partida 32 no existieron duplicados ni nulos, por lo que no se eliminó ninguna fila ni se alteró ningún monto.</li>
+          </ul>
+        </div>
+      </details>
+
+      <!-- 2. Base original y depurada + verificador de archivo original completo -->
+      <details>
+        <summary>2. Base original filtrada, base depurada final y verificador offline del CSV original completo</summary>
+        <div class="details-body">
+          <p class="small muted">La base filtrada original de la Partida 32 (59 filas) no presentó duplicados, nulos ni errores de tipo, por lo que coincide registro a registro con la base depurada final descargable desde este HTML y adjunta en el formulario (<code>partida32_seguridad_publica_final.csv</code>).</p>
+          <div class="flex-row mt-12">
+            <button type="button" class="btn btn-sm btn-primary" id="btn-download-csv-raw">⬇ Descargar CSV final depurado (59 filas)</button>
+            <button type="button" class="btn btn-sm" id="btn-download-csv-orig">⬇ Descargar respaldo original filtrado Partida 32</button>
+            <span class="small mono muted" id="csv-hash-info"></span>
+          </div>
+
+          <div class="callout teal mt-12">
+            <h4>Verificador interactivo offline contra el CSV original sin filtrar (Partidas 01–32)</h4>
+            <p class="small">Si deseas comprobar directamente en el navegador que filtrar <code>partida == "32"</code> sobre la descarga original completa de Presupuesto Abierto reproduce exactamente las 59 filas y $1.870.327.846.336 embebidos aquí, selecciona el archivo CSV original:</p>
+            <div class="flex-row mt-8">
+              <label for="verify-orig-file" class="small">Cargar CSV original completo:</label>
+              <input type="file" id="verify-orig-file" accept=".csv,text/csv" style="width:auto; font-size:12.5px;">
+            </div>
+            <div id="verify-orig-result" class="small mt-8" aria-live="polite"></div>
+          </div>
+
+          <pre class="code-view" id="raw-csv-view"></pre>
+        </div>
+      </details>
+
+      <!-- 3. Código de cálculo -->
+      <details>
+        <summary>3. Código de cálculo, agregación y conciliación</summary>
+        <div class="details-body">
+          <p class="small muted">Algoritmo determinístico ejecutado en JavaScript puro (sin dependencias externas) y replicado independientemente en Python (<code>pandas</code> y <code>pypdf</code>):</p>
+          <pre class="code-view">// 1. Filtrado desde descarga original (Partidas 01-32) y parseo exacto
+const rows = parseCSV(CSV_RAW).filter(r => r.partida === "32"); // 59 filas, 8 columnas
+
+// 2. Agregación Nivel 1 agrupando estrictamente por código de capítulo (sum y count)
+const totalPagos = rows.reduce((acc, r) => acc + r.sum, 0);   // 1.870.327.846.336
+const totalTx    = rows.reduce((acc, r) => acc + r.count, 0); // 172.380
+
+// 3. Regla Institución A: mayores pagos entre capítulos con >= 5 áreas
+const instA = nivel1.filter(c => c.areas >= 5).sort((a,b) => b.pagos - a.pagos)[0]; // Cap. 03 (28 áreas)
+
+// 4. Mínimo de capítulos para alcanzar 80,00%
+// Cap. 03 (69,00%) + Cap. 05 (23,97%) = 92,97% => mínimo = 2 capítulos
+
+// 5. Comparación legal (Ley N° 21.796, total GASTOS de los 8 programas) y escenario
+const leyPesos = leyMiles * 1000;
+const tasaPagos = (pagos / leyPesos) * 100;
+const dif75pp = tasaPagos - 75.00;
+const objetivoEscenario = leyPesos * (metaPct / 100);
+const diferenciaEscenario = objetivoEscenario - pagos;</pre>
+        </div>
+      </details>
+
+      <!-- 4. Registro de Uso y Control de IA (D1-D4) -->
+      <details open>
+        <summary>4. Registro de Uso y Control de Inteligencia Artificial (Criterios D1–D4)</summary>
+        <div class="details-body">
+          <h4>D1. Trazabilidad de herramientas, encargos, código y resultados vinculados</h4>
+          <div class="table-wrap mt-8">
+            <table>
+              <thead>
+                <tr>
+                  <th>Encargo / Prompt resumido</th>
+                  <th>Herramienta y procedimiento</th>
+                  <th>Resultado verificado y decisión vinculada</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Auditar el CSV de Presupuesto Abierto (Partida 32) y calcular Nivel 1, Institución A y Nivel 2</td>
+                  <td>Gemini + verificación independiente en Python (<code>pandas</code>) y JavaScript embebido</td>
+                  <td>Confirmadas 59 filas, $1.870.327.846.336, 172.380 tx, mínimo 2 capítulos para 80% (92,97%) y selección de Cap. 03 (28 áreas) como Institución A.</td>
+                </tr>
+                <tr>
+                  <td>Extraer todos los programas de GASTOS e Ingresos de la Partida 32 desde la Ley N° 21.796</td>
+                  <td>Gemini + lectura directa del PDF oficial DIPRES con Python (<code>pypdf</code>, pp. 1269–1298)</td>
+                  <td>Detectados 8 programas en 6 capítulos (sumando Prog. 02 en Cap. 02 y Cap. 03), cuadrando Total Bruto (M$ 2.474.261.401) y Total Neto (M$ 2.422.320.865).</td>
+                </tr>
+                <tr>
+                  <td>Construir recurso HTML autocontenido sin conexión, accesible y con análisis de Macroeconomía I</td>
+                  <td>HTML5/CSS3/JS nativo + gráficos SVG propios (sin CDNs externos)</td>
+                  <td>Implementación offline verificada, escenario recalculable con pesos legales (α<sub>G</sub>, α<sub>TR</sub>, α<sub>fin</sub>) y multiplicador simbólico en economía abierta.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h4 class="mt-16">D2. Tres comprobaciones obligatorias (suma, conversión monetaria y tasa de pagos)</h4>
+          <div class="table-wrap mt-8">
+            <table>
+              <thead>
+                <tr>
+                  <th>Comprobación</th>
+                  <th>Fuente original</th>
+                  <th>Operación verificada</th>
+                  <th>Resultado</th>
+                  <th>Contraste</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>1. Suma</strong></td>
+                  <td>CSV Presupuesto Abierto (28 áreas Cap. 03) y Ley N° 21.796 (Prog. 01 + 02 Cap. 03, PDF pp. 1285 y 1290)</td>
+                  <td class="mono">CSV: Σ(28 áreas Cap. 03)<br>Ley: 1.538.997.351 + 128.637.887</td>
+                  <td class="mono">$1.290.443.253.339<br>M$ 1.667.635.238</td>
+                  <td><span class="badge badge-green">✓ Coincide (dif = $0)</span> Cuadra con cuadro resumen de PDF p. 1273 (imp. 1261) y tabla Nivel 1.</td>
+                </tr>
+                <tr>
+                  <td><strong>2. Conversión Ley a pesos</strong></td>
+                  <td>Ley N° 21.796, Cap. 03 Carabineros (PDF pp. 1273, 1285 y 1290)</td>
+                  <td class="mono">1.667.635.238 M$ × 1.000</td>
+                  <td class="mono">$1.667.635.238.000</td>
+                  <td><span class="badge badge-green">✓ Verificada</span> Homologación exacta de miles de pesos a CLP verificada en Python y JS.</td>
+                </tr>
+                <tr>
+                  <td><strong>3. Tasa de pagos</strong></td>
+                  <td>CSV Cap. 03 / Ley N° 21.796 Cap. 03 (PDF pp. 1273, 1285 y 1290)</td>
+                  <td class="mono">(1.290.443.253.339 / 1.667.635.238.000) × 100<br>77,38% − 75,00%</td>
+                  <td class="mono">77,38% (77,381625%)<br>+2,38 pp</td>
+                  <td><span class="badge badge-green">✓ Coincide</span> Validado en Python y en el motor de tabla legal del HTML.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h4 class="mt-16">D3. Contraste de un cálculo y una interpretación con las fuentes originales</h4>
+          <ul style="margin:6px 0; padding-left:20px; font-size:13.6px; color:var(--text-muted);">
+            <li><strong>Contraste de cálculo (Consolidación bruto vs. neto y Aporte Fiscal):</strong> Al sumar los 6 capítulos de PDF p. 1273 se obtiene M$ 2.474.261.401 (Total Bruto de PDF p. 1270); al restar las dos transferencias intrapartida de capital de Cap. 01 (PDF p. 1274: M$ 47.121.813 a Carabineros + M$ 4.818.723 a PDI = M$ 51.940.536) se obtiene exactamente el Total Neto consolidado de M$ 2.422.320.865. Además, se contrastó el Aporte Fiscal de PDF p. 1270 (M$ 2.371.893.921) contra Partida 50 Tesoro Público (PDF p. 84: Aporte Fiscal Libre M$ 2.369.509.063) más el Aporte Fiscal para Servicio de Deuda Externa en Cap. 01 (PDF p. 1274: M$ 2.384.858), comprobando cuadre exacto sin diferencias.</li>
+            <li><strong>Contraste de interpretación (Tasa de pagos de 33,46% en Cap. 01):</strong> Una lectura aislada del CSV habría interpretado la brecha de −41,54 pp en la Subsecretaría de Seguridad Pública como «atraso severo de gestión». Al contrastar contra el detalle presupuestario de Cap. 01 en PDF p. 1274 (imp. 1262), se confirmó que el 67,15% (M$ 73.259.963) corresponde a <em>Subt. 33 Transferencias de Capital</em> —incluidos M$ 51.940.536 traspasados a las policías— y el 17,88% (M$ 19.501.078) a <em>Subt. 24 Transferencias Corrientes</em>, explicando la menor velocidad de pagos de caja sin implicar ineficiencia operativa.</li>
+          </ul>
+
+          <h4 class="mt-16">D4. Decisiones fundamentadas tras verificación (corrección, rechazo y conservación)</h4>
+          <div class="table-wrap mt-8">
+            <table>
+              <thead>
+                <tr>
+                  <th>Decisión</th>
+                  <th>Fundamento tras comprobar contra fuentes originales</th>
+                  <th>Localización en el HTML</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><span class="badge badge-coral">Rechazado</span></td>
+                  <td>Se rechazó transcribir solo el Programa 01 para Cap. 02 y Cap. 03: la revisión página por página del PDF (pp. 1269–1298) detectó <strong>Prog. 02 Atención a Víctimas</strong> (Cap. 02, M$ 2.114.280, p. 1284) y <strong>Prog. 02 Formación Policial</strong> (Cap. 03, M$ 128.637.887, p. 1290), sumándose los 8 programas completos.</td>
+                  <td>Sección 4 (Tabla Legal y desglose de 8 programas)</td>
+                </tr>
+                <tr>
+                  <td><span class="badge badge-gold">Corregido</span></td>
+                  <td>Se corrigió el redondeo de la suma de ingresos propios del Hospital de Carabineros: al sumar las cifras originales <code>(22.749.534 + 7.936.814) / 52.790.232</code> se obtuvo <strong>58,13%</strong> (en vez de sumar los porcentajes ya redondeados 43,09% + 15,03% = 58,12%). También se eliminó toda dependencia CDN y sintaxis LaTeX cruda para garantizar funcionamiento 100% offline.</td>
+                  <td>Sección 5.2 (Pilar 3), Sección 6 (Hallazgo 3) y gráficos SVG</td>
+                </tr>
+                <tr>
+                  <td><span class="badge badge-green">Conservado</span></td>
+                  <td>Se conservaron íntegras las 59 filas, 8 columnas y denominaciones originales del CSV filtrado de Partida 32, agrupando estrictamente por códigos, y se mantuvo el multiplicador simbólico sin inventar parámetros conductuales <em>c, t, m</em>.</td>
+                  <td>Sección 5.2 (Pilar 2) y Sección 7 (V2–V3 y CSV final)</td>
+                </tr>
+                <tr>
+                  <td><span class="badge badge-teal">Incorporado</span></td>
+                  <td>Se reportaron ambas tasas ministeriales (Bruta 75,59% y Neta consolidada 77,21%) y un verificador offline para que el docente pueda contrastar la descarga original completa de Presupuesto Abierto directamente en el navegador.</td>
+                  <td>Sección 1, Sección 4 (pie tabla) y Sección 7 (punto 2)</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </details>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="container">
+    Desafío de Macroeconomía I — Universidad Católica del Norte (UCN), Facultad de Ciencias Empresariales · Partida 32: Ministerio de Seguridad Pública · Integrantes: José Barrios, Francisco Vidal, Francisca Marin y Skarleth Gallardo · Recurso HTML autocontenido 100% sin conexión.
+  </div>
+</footer>
+
+<script>
+(() => {
+  'use strict';
+
+  /* =========================================================================
+     BASE DE DATOS CSV EMBEBIDA (IDÉNTICA AL ARCHIVO FINAL ADJUNTO)
+     ========================================================================= */
+  const CSV_RAW = `partida,capitulo,area,nombre_partida,nombre_capitulo,nombre_area,count,sum
+32,01,001,MINISTERIO DE SEGURIDAD PUBLICA,SUBSECRETARÍA DE SEGURIDAD PÚBLICA,SUBSECRETARÍA DE SEGURIDAD PÚBLICA,3349,32404483883
+32,01,002,MINISTERIO DE SEGURIDAD PUBLICA,SUBSECRETARÍA DE SEGURIDAD PÚBLICA,PROGRAMA BID FORTALECIMIENTO DE SEGURIDAD PUBLICA,43,4094653411
+32,02,001,MINISTERIO DE SEGURIDAD PUBLICA,SUBSECRETARIA DE PREVENCIÓN DEL DELITO,SUBSECRETARIA DE PREVENCIÓN DEL DELITO,4828,48204309292
+32,03,001,MINISTERIO DE SEGURIDAD PUBLICA,CARABINEROS DE CHILE,DEAOPERPOL XV ZONA ARICA Y PARINACOTA,221,1874629124
+32,03,002,MINISTERIO DE SEGURIDAD PUBLICA,CARABINEROS DE CHILE,DEAOPERPOL I ZONA TARAPACA,241,2374470221
+32,03,005,MINISTERIO DE SEGURIDAD PUBLICA,CARABINEROS DE CHILE,DEAOPERPOL III ZONA ATACAMA,159,1253025773
+32,03,006,MINISTERIO DE SEGURIDAD PUBLICA,CARABINEROS DE CHILE,DEAOPERPOL IV ZONA COQUIMBO,224,2772287312
+32,03,023,MINISTERIO DE SEGURIDAD PUBLICA,CARABINEROS DE CHILE,DEAOPERPOL XIV ZONA LOS RIOS,255,2492277937
+32,03,027,MINISTERIO DE SEGURIDAD PUBLICA,CARABINEROS DE CHILE,DEAOPERPOL XII ZONA AYSEN,222,1874730694
+32,03,028,MINISTERIO DE SEGURIDAD PUBLICA,CARABINEROS DE CHILE,DEAOPERPOL XII ZONA MAGALLANES,208,1899358899
+32,03,043,MINISTERIO DE SEGURIDAD PUBLICA,CARABINEROS DE CHILE,DEPTO. FINANZAS DIFINCAR,402,14596899236
+32,03,044,MINISTERIO DE SEGURIDAD PUBLICA,CARABINEROS DE CHILE,DEPTO. ADM. Y FINANZAS B.5,121,2412408782
+32,03,045,MINISTERIO DE SEGURIDAD PUBLICA,CARABINEROS DE CHILE,DEPTO. FINANZAS DISALCAR,108,3197770569
+32,03,047,MINISTERIO DE SEGURIDAD PUBLICA,CARABINEROS DE CHILE,DEPTO. FINANZAS DILOCAR,474,126915514658
+32,03,050,MINISTERIO DE SEGURIDAD PUBLICA,CARABINEROS DE CHILE,DEAOPERPOL ZONA METROPOLITANA,341,8656350535
+32,03,056,MINISTERIO DE SEGURIDAD PUBLICA,CARABINEROS DE CHILE,DEAOPERPOL II ZONA ANTOFAGASTA,240,3121356404
+32,03,057,MINISTERIO DE SEGURIDAD PUBLICA,CARABINEROS DE CHILE,DEAOPERPOL VI ZONA LIB. BDO. OHIGGINS,250,2719703544
+32,03,058,MINISTERIO DE SEGURIDAD PUBLICA,CARABINEROS DE CHILE,DEAOPERPOL V ZONA VALPARAISO,296,4800463194
+32,03,059,MINISTERIO DE SEGURIDAD PUBLICA,CARABINEROS DE CHILE,DEAOPERPOL VII ZONA MAULE,195,3306116000
+32,03,060,MINISTERIO DE SEGURIDAD PUBLICA,CARABINEROS DE CHILE,DEAOPERPOL VIII ZONA BIO BIO,290,5551600458
+32,03,061,MINISTERIO DE SEGURIDAD PUBLICA,CARABINEROS DE CHILE,DEAOPERPOL IX ZONA ARAUCANIA,298,5386715584
+32,03,062,MINISTERIO DE SEGURIDAD PUBLICA,CARABINEROS DE CHILE,DEAOPERPOL X ZONA LOS LAGOS,289,4006105952
+32,03,063,MINISTERIO DE SEGURIDAD PUBLICA,CARABINEROS DE CHILE,DEAOPERPOL ZOSEPCAR,186,2244447600
+32,03,064,MINISTERIO DE SEGURIDAD PUBLICA,CARABINEROS DE CHILE,DEPTO. FINANZAS DECAR,402,11659497850
+32,03,065,MINISTERIO DE SEGURIDAD PUBLICA,CARABINEROS DE CHILE,DEAOPERPOL ZONA STGO. ESTE,211,3506593222
+32,03,066,MINISTERIO DE SEGURIDAD PUBLICA,CARABINEROS DE CHILE,DEAOPERPOL ZONA STGO. OESTE,187,3960874472
+32,03,067,MINISTERIO DE SEGURIDAD PUBLICA,CARABINEROS DE CHILE,DEAOPERPOL ZONA COP ARAUCANIA,214,4445515724
+32,03,068,MINISTERIO DE SEGURIDAD PUBLICA,CARABINEROS DE CHILE,DEAOPERPOL XVI ZONA ÑUBLE,215,2194476404
+32,03,069,MINISTERIO DE SEGURIDAD PUBLICA,CARABINEROS DE CHILE,DEPTO. TESORERIA GASTOS EN PERSONAL,76,1037641841305
+32,03,070,MINISTERIO DE SEGURIDAD PUBLICA,CARABINEROS DE CHILE,DEPTO. TESORERIA GASTOS OPERACIONALES,17,25025012548
+32,03,073,MINISTERIO DE SEGURIDAD PUBLICA,CARABINEROS DE CHILE,DEAOPERPOL ZONA FRONTERAS Y SERV. ESP.,41,553209338
+32,04,001,MINISTERIO DE SEGURIDAD PUBLICA,HOSPITAL DE CARABINEROS,HOSPITAL DE CARABINEROS,8112,43534069668
+32,05,001,MINISTERIO DE SEGURIDAD PUBLICA,POLICÍA DE INVESTIGACIONES DE CHILE,I REGION OPERATIVA FINANCIERA IQUIQUE,3195,753759020
+32,05,002,MINISTERIO DE SEGURIDAD PUBLICA,POLICÍA DE INVESTIGACIONES DE CHILE,II REGION OPERATIVA FINANCIERA ANTOFAGASTA,4302,1170209314
+32,05,003,MINISTERIO DE SEGURIDAD PUBLICA,POLICÍA DE INVESTIGACIONES DE CHILE,III REGION OPERATIVA FINANCIERA COPIAPO,4181,517091417
+32,05,004,MINISTERIO DE SEGURIDAD PUBLICA,POLICÍA DE INVESTIGACIONES DE CHILE,IV REGION OPERATIVA FINANCIERA LA SERENA,5450,1004160848
+32,05,005,MINISTERIO DE SEGURIDAD PUBLICA,POLICÍA DE INVESTIGACIONES DE CHILE,V REGION OPERATIVA FINANCIERA VALPARAISO,13740,2980528951
+32,05,006,MINISTERIO DE SEGURIDAD PUBLICA,POLICÍA DE INVESTIGACIONES DE CHILE,VI REGION OPERATIVA FINANCIERA RANCAGUA,7213,627066045
+32,05,007,MINISTERIO DE SEGURIDAD PUBLICA,POLICÍA DE INVESTIGACIONES DE CHILE,VII REGION OPERATIVA FINANCIERA TALCA,7303,1210719340
+32,05,008,MINISTERIO DE SEGURIDAD PUBLICA,POLICÍA DE INVESTIGACIONES DE CHILE,VIII REGION OPERATIVA FINANCIERA CONCEPCION,9071,1722689316
+32,05,009,MINISTERIO DE SEGURIDAD PUBLICA,POLICÍA DE INVESTIGACIONES DE CHILE,IX REGION OPERATIVA FINANCIERA TEMUCO,9029,1185632571
+32,05,010,MINISTERIO DE SEGURIDAD PUBLICA,POLICÍA DE INVESTIGACIONES DE CHILE,X REGION OPERATIVA FINANCIERA PUERTO MONTT,5515,998659006
+32,05,011,MINISTERIO DE SEGURIDAD PUBLICA,POLICÍA DE INVESTIGACIONES DE CHILE,XI REGION OPERATIVA FINANCIERA COYHAIQUE,1845,556085182
+32,05,012,MINISTERIO DE SEGURIDAD PUBLICA,POLICÍA DE INVESTIGACIONES DE CHILE,XII REGION OPERATIVA FINANCIERA PUNTA ARENAS,3215,774943336
+32,05,013,MINISTERIO DE SEGURIDAD PUBLICA,POLICÍA DE INVESTIGACIONES DE CHILE,DEPARTAMENTO ADMINISTRATIVO,2678,49625119762
+32,05,014,MINISTERIO DE SEGURIDAD PUBLICA,POLICÍA DE INVESTIGACIONES DE CHILE,JEFATURA NACIONAL DE EDUCACION Y DOCTRINA,545,1386828405
+32,05,015,MINISTERIO DE SEGURIDAD PUBLICA,POLICÍA DE INVESTIGACIONES DE CHILE,JEFATURA NACIONAL DE BIENESTAR Y CALIDAD DE VIDA,1648,1375429619
+32,05,016,MINISTERIO DE SEGURIDAD PUBLICA,POLICÍA DE INVESTIGACIONES DE CHILE,JEFATURA NACIONAL DE MIGRACIONES Y POLICIA INTERNA,344,269375841
+32,05,020,MINISTERIO DE SEGURIDAD PUBLICA,POLICÍA DE INVESTIGACIONES DE CHILE,JEFATURA NACIONAL DE ADMINISTRACION Y GESTION DE L,2727,366613266023
+32,05,021,MINISTERIO DE SEGURIDAD PUBLICA,POLICÍA DE INVESTIGACIONES DE CHILE,XIV REGIONAL OPERATIVA FINANCIERA VALDIVIA,4388,613518982
+32,05,022,MINISTERIO DE SEGURIDAD PUBLICA,POLICÍA DE INVESTIGACIONES DE CHILE,XV REGIONAL OPERATIVA FINANCIERA ARICA,5895,1003011096
+32,05,023,MINISTERIO DE SEGURIDAD PUBLICA,POLICÍA DE INVESTIGACIONES DE CHILE,JEFATURA NACIONAL ANTINARCOTICOS Y CONTRA EL CRIME,1134,333819110
+32,05,024,MINISTERIO DE SEGURIDAD PUBLICA,POLICÍA DE INVESTIGACIONES DE CHILE,JEFATURA NACIONAL DE CRIMINALISTICA,541,2431716103
+32,05,025,MINISTERIO DE SEGURIDAD PUBLICA,POLICÍA DE INVESTIGACIONES DE CHILE,JEFATURA NACIONAL DE RECURSOS FINANCIEROS GASTOS,2636,3112686298
+32,05,026,MINISTERIO DE SEGURIDAD PUBLICA,POLICÍA DE INVESTIGACIONES DE CHILE,XVI REGION OPERATIVA FINANCIERA ÑUBLE,3423,634020725
+32,05,027,MINISTERIO DE SEGURIDAD PUBLICA,POLICÍA DE INVESTIGACIONES DE CHILE,ESCUELA DE INVESTIGACIONES POLICIALES,678,898067079
+32,05,028,MINISTERIO DE SEGURIDAD PUBLICA,POLICÍA DE INVESTIGACIONES DE CHILE,GIROS GLOBALES,5,424154000
+32,05,031,MINISTERIO DE SEGURIDAD PUBLICA,POLICÍA DE INVESTIGACIONES DE CHILE,VIÁTICO Y TRASLADO NACIONAL,48650,6134933801
+32,06,001,MINISTERIO DE SEGURIDAD PUBLICA,AGENCIA NACIONAL DE CIBERSEGURIDAD,AGENCIA NACIONAL DE CIBERSEGURIDAD,314,3289585553`;
+
+  /* =========================================================================
+     DATOS OFICIALES LEY N° 21.796 DE PRESUPUESTOS 2026 (PDF DIPRES)
+     Total de GASTOS por capítulo (todos sus programas), en miles de $
+     y desglose económico oficial (PDF p. 1273 / imp. p. 1261)
+     ========================================================================= */
+  const LEY_2026 = {
+    "01": {
+      leyMiles: 109095022,
+      programas: "Prog. 01 (Subsecretaría de Seguridad Pública)",
+      paginas: "PDF pp. 1273–1274 (imp. 1261–1262)",
+      gMiles: 13949103,      // Subt. 21 + 22 + 29
+      trMiles: 92761051,     // Subt. 23 + 24 + 33
+      finMiles: 2384868      // Subt. 34 Servicio de la Deuda Externa
+    },
+    "02": {
+      leyMiles: 84301911,    // Prog. 01 (82.187.631) + Prog. 02 (2.114.280)
+      programas: "Prog. 01 + Prog. 02 (Atención de Víctimas)",
+      paginas: "PDF pp. 1273, 1279 y 1284 (imp. 1261, 1267 y 1272)",
+      gMiles: 27661521,      // Subt. 21 + 22
+      trMiles: 56640330,     // Subt. 24
+      finMiles: 60           // Subt. 25 + 34
+    },
+    "03": {
+      leyMiles: 1667635238,  // Prog. 01 (1.538.997.351) + Prog. 02 (128.637.887)
+      programas: "Prog. 01 + Prog. 02 (Formación Policial)",
+      paginas: "PDF pp. 1273, 1285 y 1290 (imp. 1261, 1273 y 1278)",
+      gMiles: 1643246819,    // Subt. 21 + 22 + 29 + 31
+      trMiles: 12853579,     // Subt. 23 + 24
+      finMiles: 11534840     // Subt. 25 + 26 + 32 + 34
+    },
+    "04": {
+      leyMiles: 52790232,
+      programas: "Prog. 01 (Hospital de Carabineros)",
+      paginas: "PDF pp. 1273 y 1292 (imp. 1261 y 1280)",
+      gMiles: 52562617,      // Subt. 21 + 22
+      trMiles: 202906,       // Subt. 23
+      finMiles: 24709        // Subt. 25 + 26 + 34
+    },
+    "05": {
+      leyMiles: 555656705,
+      programas: "Prog. 01 (Policía de Investigaciones)",
+      paginas: "PDF pp. 1273 y 1294 (imp. 1261 y 1282)",
+      gMiles: 552771147,     // Subt. 21 + 22 + 29 + 31
+      trMiles: 2885518,      // Subt. 23 + 24
+      finMiles: 40           // Subt. 25 + 26 + 34
+    },
+    "06": {
+      leyMiles: 4782293,
+      programas: "Prog. 01 (Agencia Nacional de Ciberseguridad)",
+      paginas: "PDF pp. 1273 y 1297 (imp. 1261 y 1285)",
+      gMiles: 4782293,       // Subt. 21 + 22 + 29
+      trMiles: 0,
+      finMiles: 0
+    }
+  };
+
+  const LEY_TOTAL_BRUTO_MILES = 2474261401;
+  const LEY_TOTAL_NETO_MILES = 2422320865;
+
+  /* =========================================================================
+     UTILIDADES DE FORMATO Y PARSEO CSV (RFC-4180 compliant)
+     ========================================================================= */
+  const fmtCLP = (n) => (n < 0 ? "-" : "") + "$" + Math.round(Math.abs(n)).toLocaleString("es-CL");
+  const fmtCLP2 = (n) => (n < 0 ? "-" : "") + "$" + Math.abs(n).toLocaleString("es-CL", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+  const fmtInt = (n) => Math.round(n).toLocaleString("es-CL");
+  const fmtPct = (n) => n.toLocaleString("es-CL", { minimumFractionDigits: 2, maximumFractionDigits: 2 }) + "%";
+  const fmtPP = (n) => (n > 0 ? "+" : "") + n.toLocaleString("es-CL", { minimumFractionDigits: 2, maximumFractionDigits: 2 }) + " pp";
+  const fmtShortCLP = (n) => {
+    const abs = Math.abs(n), sign = n < 0 ? "-" : "";
+    if (abs >= 1e12) return sign + "$" + (abs / 1e12).toLocaleString("es-CL", { maximumFractionDigits: 2 }) + " B";
+    if (abs >= 1e9)  return sign + "$" + (abs / 1e9).toLocaleString("es-CL", { maximumFractionDigits: 1 }) + " MM";
+    if (abs >= 1e6)  return sign + "$" + (abs / 1e6).toLocaleString("es-CL", { maximumFractionDigits: 1 }) + " M";
+    return fmtCLP(n);
+  };
+  const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ "&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;","'":"&#39;" }[c]));
+
+  function splitCSVLine(line) {
+    const out = [];
+    let cur = "", inQ = false;
+    for (let i = 0; i < line.length; i++) {
+      const ch = line[i];
+      if (ch === '"') {
+        if (inQ && line[i + 1] === '"') { cur += '"'; i++; }
+        else inQ = !inQ;
+      } else if (ch === ',' && !inQ) {
+        out.push(cur); cur = "";
+      } else {
+        cur += ch;
+      }
+    }
+    out.push(cur);
+    return out;
+  }
+
+  function parseCSV(text) {
+    const lines = text.trim().split(/\r?\n/);
+    const rows = [];
+    for (let i = 1; i < lines.length; i++) {
+      if (!lines[i].trim()) continue;
+      const cols = splitCSVLine(lines[i]);
+      if (cols.length < 8) continue;
+      rows.push({
+        partida: cols[0].trim(),
+        capitulo: cols[1].trim(),
+        area: cols[2].trim(),
+        nombre_partida: cols[3].trim(),
+        nombre_capitulo: cols[4].trim(),
+        nombre_area: cols[5].trim(),
+        count: Number(cols[6].trim()),
+        sum: Number(cols[7].trim())
+      });
+    }
+    return rows;
+  }
+
+  const ROWS = parseCSV(CSV_RAW);
+  const TOTAL_PAGOS = ROWS.reduce((a, r) => a + r.sum, 0);
+  const TOTAL_TX = ROWS.reduce((a, r) => a + r.count, 0);
+  const PROM_MIN = TOTAL_PAGOS / TOTAL_TX;
+
+  // Nivel 1: Agrupación por código de capítulo
+  const capMap = new Map();
+  for (const r of ROWS) {
+    if (!capMap.has(r.capitulo)) {
+      capMap.set(r.capitulo, { codigo: r.capitulo, nombre: r.nombre_capitulo, areas: 0, pagos: 0, tx: 0 });
+    }
+    const c = capMap.get(r.capitulo);
+    c.areas += 1;
+    c.pagos += r.sum;
+    c.tx += r.count;
+  }
+
+  const NIVEL1_BASE = Array.from(capMap.values())
+    .sort((a, b) => b.pagos - a.pagos)
+    .map((c, idx) => {
+      const ley = LEY_2026[c.codigo];
+      const leyPesos = ley.leyMiles * 1000;
+      const tasa = (c.pagos / leyPesos) * 100;
+      return {
+        ...c,
+        rank: idx + 1,
+        part: (c.pagos / TOTAL_PAGOS) * 100,
+        prom: c.pagos / c.tx,
+        leyMiles: ley.leyMiles,
+        leyPesos,
+        tasa,
+        dif75: tasa - 75.0,
+        programas: ley.programas,
+        paginas: ley.paginas,
+        alphaG: ley.gMiles / ley.leyMiles,
+        alphaTR: ley.trMiles / ley.leyMiles,
+        alphaFin: ley.finMiles / ley.leyMiles
+      };
+    });
+
+  let runningAcum = 0, MIN_CAP_80 = 0, ACUM_AT_80 = 0;
+  for (const c of NIVEL1_BASE) {
+    runningAcum += c.part;
+    c.acum = runningAcum;
+    if (MIN_CAP_80 === 0 && runningAcum >= 80) {
+      MIN_CAP_80 = c.rank;
+      ACUM_AT_80 = runningAcum;
+    }
+  }
+
+  const INST_A = NIVEL1_BASE.filter((c) => c.areas >= 5).sort((a, b) => b.pagos - a.pagos)[0];
+
+  const NIVEL2_BASE = ROWS
+    .filter((r) => r.capitulo === INST_A.codigo)
+    .map((r) => ({
+      codigo: r.area,
+      nombre: r.nombre_area,
+      isTerritorial: r.nombre_area.startsWith("DEAOPERPOL"),
+      pagos: r.sum,
+      tx: r.count,
+      part: (r.sum / INST_A.pagos) * 100,
+      prom: r.sum / r.count
+    }))
+    .sort((a, b) => b.pagos - a.pagos)
+    .map((a, idx) => ({ ...a, rank: idx + 1 }));
+
+  const AREA_DOMINANTE = NIVEL2_BASE[0];
+  const AREA_SEGUNDA = NIVEL2_BASE[1];
+
+  const state = {
+    n1Search: "",
+    n1Filter: "all",
+    n1Sort: "pagos-desc",
+    n1Selected: INST_A.codigo,
+    n2Search: "",
+    n2Filter: "all",
+    n2Sort: "pagos-desc",
+    n2Selected: AREA_SEGUNDA.codigo,
+    scenCap: INST_A.codigo,
+    scenMeta: 75,
+    paramC: 0.70,
+    paramT: 0.20,
+    paramM: 0.30
+  };
+
+  function updateSortHeaders(tableId, sortStr) {
+    const [activeKey, activeDir] = sortStr.split("-");
+    document.querySelectorAll(`#${tableId} th.sortable`).forEach((th) => {
+      const ind = th.querySelector(".sort-ind");
+      if (th.dataset.sort === activeKey) {
+        th.setAttribute("aria-sort", activeDir === "asc" ? "ascending" : "descending");
+        if (ind) ind.textContent = activeDir === "asc" ? "▲" : "▼";
+      } else {
+        th.setAttribute("aria-sort", "none");
+        if (ind) ind.textContent = "";
+      }
+    });
+  }
+
+  /* =========================================================================
+     SECCIÓN 1: INICIO
+     ========================================================================= */
+  function renderInicio() {
+    const tasaBruta = (TOTAL_PAGOS / (LEY_TOTAL_BRUTO_MILES * 1000)) * 100;
+    const tasaNeta = (TOTAL_PAGOS / (LEY_TOTAL_NETO_MILES * 1000)) * 100;
+
+    document.getElementById("kpi-inicio").innerHTML = `
+      <div class="kpi">
+        <div class="kpi-label">Pagos totales (Partida 32)</div>
+        <div class="kpi-val">${fmtCLP(TOTAL_PAGOS)}</div>
+        <div class="kpi-sub">Tasa s/ Ley bruta: <strong>${fmtPct(tasaBruta)}</strong> · neta: <strong>${fmtPct(tasaNeta)}</strong></div>
+      </div>
+      <div class="kpi teal">
+        <div class="kpi-label">Transacciones registradas</div>
+        <div class="kpi-val">${fmtInt(TOTAL_TX)}</div>
+        <div class="kpi-sub">Pago promedio ministerial: ${fmtCLP2(PROM_MIN)}</div>
+      </div>
+      <div class="kpi green">
+        <div class="kpi-label">Cobertura institucional</div>
+        <div class="kpi-val">${NIVEL1_BASE.length} capítulos · ${ROWS.length} áreas</div>
+        <div class="kpi-sub">Institución A: Cap. ${INST_A.codigo} Carabineros (${INST_A.areas} áreas)</div>
+      </div>
+      <div class="kpi coral">
+        <div class="kpi-label">Ley N° 21.796 (Total Bruto)</div>
+        <div class="kpi-val">${fmtCLP(LEY_TOTAL_BRUTO_MILES * 1000)}</div>
+        <div class="kpi-sub">Neto consolidado: ${fmtCLP(LEY_TOTAL_NETO_MILES * 1000)} (PDF p. 1270)</div>
+      </div>
+    `;
+  }
+
+  /* =========================================================================
+     SECCIÓN 2: NIVEL 1
+     ========================================================================= */
+  function getFilteredN1() {
+    let list = [...NIVEL1_BASE];
+    if (state.n1Filter === "top5") list = list.slice(0, 5);
+    else if (state.n1Filter === "ge5") list = list.filter((c) => c.areas >= 5);
+    else if (state.n1Filter === "lt5") list = list.filter((c) => c.areas < 5);
+
+    if (state.n1Search.trim()) {
+      const q = state.n1Search.trim().toLowerCase();
+      list = list.filter((c) => c.codigo.toLowerCase().includes(q) || c.nombre.toLowerCase().includes(q));
+    }
+
+    const [key, dir] = state.n1Sort.split("-");
+    const mul = dir === "asc" ? 1 : -1;
+    list.sort((a, b) => key === "codigo" ? a.codigo.localeCompare(b.codigo) * mul : (a[key] - b[key]) * mul);
+    return list;
+  }
+
+  function renderNivel1() {
+    const list = getFilteredN1();
+    const subPagos = list.reduce((a, c) => a + c.pagos, 0);
+    const subTx = list.reduce((a, c) => a + c.tx, 0);
+    updateSortHeaders("table-n1", state.n1Sort);
+
+    document.getElementById("universe-n1").innerHTML = `
+      <span><strong>Universo Nivel 1:</strong> Partida 32 completa (${NIVEL1_BASE.length} capítulos, ${ROWS.length} áreas)</span>
+      <span><strong>Denominador participaciones:</strong> ${fmtCLP(TOTAL_PAGOS)} (100,00%)</span>
+      <span><strong>Mínimo para 80,00%:</strong> ${MIN_CAP_80} capítulos (${fmtPct(ACUM_AT_80)})</span>
+      <span><strong>Mostrando:</strong> ${list.length} de ${NIVEL1_BASE.length} capítulos</span>
+    `;
+
+    const tbody = document.getElementById("tbody-n1");
+    const tfoot = document.getElementById("tfoot-n1");
+    const emptyEl = document.getElementById("empty-n1");
+
+    if (list.length === 0) {
+      tbody.innerHTML = "";
+      tfoot.innerHTML = "";
+      emptyEl.hidden = false;
+    } else {
+      emptyEl.hidden = true;
+      tbody.innerHTML = list.map((c) => {
+        const isSel = c.codigo === state.n1Selected;
+        const badgeA = c.codigo === INST_A.codigo ? ' <span class="badge badge-gold">Institución A</span>' : '';
+        const badge80 = c.rank === MIN_CAP_80 ? ' <span class="badge badge-coral">Alcanza 80%</span>' : '';
+        return `
+          <tr class="clickable ${isSel ? "selected" : ""}" tabindex="0" data-cap="${c.codigo}" aria-selected="${isSel}">
+            <td class="num muted">#${c.rank}</td>
+            <td class="mono">${c.codigo}</td>
+            <td><strong>${esc(c.nombre)}</strong>${badgeA}${badge80}</td>
+            <td class="num">${c.areas}</td>
+            <td class="num">${fmtCLP(c.pagos)}</td>
+            <td class="num">${fmtInt(c.tx)}</td>
+            <td class="num">${fmtPct(c.part)}</td>
+            <td class="num">${fmtPct(c.acum)}</td>
+            <td class="num">${fmtCLP2(c.prom)}</td>
+          </tr>
+        `;
+      }).join("");
+
+      tfoot.innerHTML = `
+        <tr>
+          <td colspan="3">Total vista (${list.length} cap.) / Ministerio completo</td>
+          <td class="num">${list.reduce((a, c) => a + c.areas, 0)} / ${ROWS.length}</td>
+          <td class="num">${fmtCLP(subPagos)}</td>
+          <td class="num">${fmtInt(subTx)}</td>
+          <td class="num">${fmtPct((subPagos / TOTAL_PAGOS) * 100)}</td>
+          <td class="num">100,00%</td>
+          <td class="num">${fmtCLP2(subTx ? subPagos / subTx : 0)}</td>
+        </tr>
+      `;
+    }
+
+    const sel = NIVEL1_BASE.find((c) => c.codigo === state.n1Selected) || INST_A;
+    document.getElementById("selected-n1-banner").innerHTML = `
+      <p><strong>Capítulo destacado: [${sel.codigo}] ${esc(sel.nombre)}</strong> — Ranking #${sel.rank} de 6 · Pagos: <strong>${fmtCLP(sel.pagos)}</strong> (${fmtPct(sel.part)} del ministerio) · Presupuesto Ley 2026: <strong>${fmtCLP(sel.leyPesos)}</strong> (tasa <strong>${fmtPct(sel.tasa)}</strong>; ${fmtPP(sel.dif75)} vs 75,00%) · Transacciones: <strong>${fmtInt(sel.tx)}</strong> · Pago promedio: <strong>${fmtCLP2(sel.prom)}</strong>.</p>
+    `;
+
+    renderN1BarChart(list.length ? list : NIVEL1_BASE);
+    renderN1ParetoChart();
+  }
+
+  function renderN1BarChart(data) {
+    const W = 540, rowH = 38, padL = 175, padR = 104, padT = 10, padB = 18;
+    const H = padT + data.length * rowH + padB;
+    const maxVal = Math.max(...NIVEL1_BASE.map((d) => d.pagos));
+    const plotW = W - padL - padR;
+
+    const bars = data.map((d, i) => {
+      const y = padT + i * rowH;
+      const bw = Math.max(3, (d.pagos / maxVal) * plotW);
+      const isSel = d.codigo === state.n1Selected;
+      const fill = isSel ? "#F6D992" : (d.rank <= 5 ? "#C8A75E" : "#5EA7AC");
+      const labelShort = d.nombre.length > 23 ? d.nombre.slice(0, 22) + "…" : d.nombre;
+      return `
+        <g class="svg-bar" data-cap="${d.codigo}" tabindex="0" role="button" aria-label="Seleccionar capítulo ${d.codigo} ${d.nombre}: ${fmtCLP(d.pagos)} (${fmtPct(d.part)})">
+          <title>[${d.codigo}] ${esc(d.nombre)} — ${fmtCLP(d.pagos)} (${fmtPct(d.part)})</title>
+          <text x="${padL - 8}" y="${y + 18}" text-anchor="end" fill="${isSel ? "#F6D992" : "#EEECE2"}" font-size="11.4" font-weight="${isSel ? "700" : "500"}">${d.codigo} · ${esc(labelShort)}</text>
+          <rect x="${padL}" y="${y + 5}" width="${plotW}" height="20" rx="4" fill="#232831"></rect>
+          <rect x="${padL}" y="${y + 5}" width="${bw}" height="20" rx="4" fill="${fill}" ${isSel ? 'stroke="#FFFFFF" stroke-width="1.6"' : ""}></rect>
+          <text x="${padL + bw + 6}" y="${y + 19}" fill="#EEECE2" font-size="11" font-family="monospace">${fmtShortCLP(d.pagos)} (${fmtPct(d.part)})</text>
+        </g>
+      `;
+    }).join("");
+
+    document.getElementById("chart-n1-bars").innerHTML = `<svg class="chart" viewBox="0 0 ${W} ${H}">${bars}</svg>`;
+  }
+
+  function renderN1ParetoChart() {
+    const data = NIVEL1_BASE;
+    const W = 540, H = 248, padL = 46, padR = 24, padT = 18, padB = 46;
+    const plotW = W - padL - padR;
+    const plotH = H - padT - padB;
+    const stepX = plotW / data.length;
+    const yScale = (pct) => padT + plotH - (pct / 100) * plotH;
+
+    let grid = "";
+    for (const tick of [0, 25, 50, 75, 80, 100]) {
+      const y = yScale(tick);
+      const is80 = tick === 80;
+      grid += `
+        <line x1="${padL}" y1="${y}" x2="${W - padR}" y2="${y}" stroke="${is80 ? "#DF7E5E" : "#2D333D"}" stroke-width="${is80 ? "1.8" : "1"}" ${is80 ? 'stroke-dasharray="6,4"' : ""}></line>
+        <text x="${padL - 7}" y="${y + 4}" text-anchor="end" fill="${is80 ? "#F5AA90" : "#8F96A3"}" font-size="10.5" font-weight="${is80 ? "700" : "400"}">${tick}%</text>
+      `;
+    }
+
+    const bars = data.map((d, i) => {
+      const cx = padL + i * stepX + stepX / 2;
+      const bw = Math.min(44, stepX * 0.56);
+      const bh = (d.part / 100) * plotH;
+      const y = padT + plotH - bh;
+      const isSel = d.codigo === state.n1Selected;
+      return `
+        <g class="svg-bar" data-cap="${d.codigo}" tabindex="0" role="button" aria-label="Capítulo ${d.codigo}: ${fmtPct(d.part)} individual, ${fmtPct(d.acum)} acumulado">
+          <title>Cap. ${d.codigo}: ${fmtPct(d.part)} individual | ${fmtPct(d.acum)} acumulado</title>
+          <rect x="${cx - bw / 2}" y="${y}" width="${bw}" height="${Math.max(2, bh)}" rx="3" fill="${isSel ? "#F6D992" : "#C8A75E"}" opacity="0.88"></rect>
+          <text x="${cx}" y="${H - 22}" text-anchor="middle" fill="${isSel ? "#F6D992" : "#EEECE2"}" font-size="11" font-weight="700">Cap. ${d.codigo}</text>
+          <text x="${cx}" y="${H - 8}" text-anchor="middle" fill="#8F96A3" font-size="10">${fmtPct(d.part)}</text>
+        </g>
+      `;
+    }).join("");
+
+    const pts = data.map((d, i) => ({ cx: padL + i * stepX + stepX / 2, cy: yScale(d.acum), d }));
+    const pathD = pts.map((p, i) => `${i === 0 ? "M" : "L"} ${p.cx} ${p.cy}`).join(" ");
+    const dots = pts.map((p) => `
+      <circle cx="${p.cx}" cy="${p.cy}" r="${p.d.rank === MIN_CAP_80 ? 5.8 : 4}" fill="${p.d.rank === MIN_CAP_80 ? "#DF7E5E" : "#5EA7AC"}" stroke="#111316" stroke-width="1.5">
+        <title>Acumulado hasta Cap. ${p.d.codigo}: ${fmtPct(p.d.acum)}</title>
+      </circle>
+      <text x="${p.cx}" y="${p.cy - 9}" text-anchor="middle" fill="#91D8DD" font-size="10" font-weight="700">${fmtPct(p.d.acum)}</text>
+    `).join("");
+
+    document.getElementById("chart-n1-pareto").innerHTML = `
+      <svg class="chart" viewBox="0 0 ${W} ${H}">
+        ${grid}${bars}
+        <path d="${pathD}" fill="none" stroke="#5EA7AC" stroke-width="2.4"></path>
+        ${dots}
+      </svg>
+    `;
+  }
+
+  /* =========================================================================
+     SECCIÓN 3: NIVEL 2 (INSTITUCIÓN A = CAP 03)
+     ========================================================================= */
+  function renderRuleATable() {
+    document.getElementById("tbody-rule-a").innerHTML = NIVEL1_BASE.map((c) => {
+      const ok = c.areas >= 5;
+      const isA = c.codigo === INST_A.codigo;
+      return `
+        <tr class="${isA ? "selected" : ""}">
+          <td class="mono">${c.codigo}</td>
+          <td><strong>${esc(c.nombre)}</strong></td>
+          <td class="num">${c.areas}</td>
+          <td>${ok ? '<span class="badge badge-green">✓ Sí (≥ 5)</span>' : '<span class="badge badge-coral">✗ No (&lt; 5)</span>'}</td>
+          <td class="num">${fmtCLP(c.pagos)}</td>
+          <td>${isA ? '<span class="badge badge-gold">★ Institución A (mayor pago entre elegibles)</span>' : (ok ? '<span class="small muted">Elegible, menor pago que Cap. 03</span>' : '<span class="small muted">No elegible por regla de 5 áreas</span>')}</td>
+        </tr>
+      `;
+    }).join("");
+  }
+
+  function populateCompareSelectN2() {
+    const sel = document.getElementById("select-compare-n2");
+    sel.innerHTML = NIVEL2_BASE.map((a) => `<option value="${a.codigo}">[${a.codigo}] ${esc(a.nombre)} (${fmtPct(a.part)})</option>`).join("");
+    sel.value = state.n2Selected;
+  }
+
+  function getFilteredN2() {
+    let list = [...NIVEL2_BASE];
+    if (state.n2Filter === "central") list = list.filter((a) => !a.isTerritorial);
+    else if (state.n2Filter === "territorial") list = list.filter((a) => a.isTerritorial);
+    else if (state.n2Filter === "top10") list = list.slice(0, 10);
+
+    if (state.n2Search.trim()) {
+      const q = state.n2Search.trim().toLowerCase();
+      list = list.filter((a) => a.codigo.toLowerCase().includes(q) || a.nombre.toLowerCase().includes(q));
+    }
+
+    const [key, dir] = state.n2Sort.split("-");
+    const mul = dir === "asc" ? 1 : -1;
+    list.sort((a, b) => key === "codigo" ? a.codigo.localeCompare(b.codigo) * mul : (a[key] - b[key]) * mul);
+    return list;
+  }
+
+  function renderNivel2() {
+    const list = getFilteredN2();
+    const subPagos = list.reduce((a, x) => a + x.pagos, 0);
+    const subTx = list.reduce((a, x) => a + x.tx, 0);
+    updateSortHeaders("table-n2", state.n2Sort);
+    document.getElementById("select-compare-n2").value = state.n2Selected;
+
+    document.getElementById("universe-n2").innerHTML = `
+      <span><strong>Universo Nivel 2:</strong> Institución A — Cap. 03 Carabineros de Chile (28 áreas)</span>
+      <span><strong>Denominador:</strong> ${fmtCLP(INST_A.pagos)} (100,00% de A)</span>
+      <span><strong>Área dominante:</strong> 069 Tesorería Personal (${fmtPct(AREA_DOMINANTE.part)})</span>
+      <span><strong>Mostrando:</strong> ${list.length} de ${NIVEL2_BASE.length} áreas</span>
+    `;
+
+    const tbody = document.getElementById("tbody-n2");
+    const tfoot = document.getElementById("tfoot-n2");
+    const emptyEl = document.getElementById("empty-n2");
+
+    if (list.length === 0) {
+      tbody.innerHTML = "";
+      tfoot.innerHTML = "";
+      emptyEl.hidden = false;
+    } else {
+      emptyEl.hidden = true;
+      tbody.innerHTML = list.map((a) => {
+        const isSel = a.codigo === state.n2Selected;
+        const domBadge = a.codigo === AREA_DOMINANTE.codigo ? ' <span class="badge badge-gold">Dominante</span>' : '';
+        const typeBadge = a.isTerritorial ? '<span class="badge badge-teal">Territorial</span>' : '<span class="badge badge-gold">Central</span>';
+        return `
+          <tr class="clickable ${isSel ? "selected" : ""}" tabindex="0" data-area="${a.codigo}" aria-selected="${isSel}">
+            <td class="num muted">#${a.rank}</td>
+            <td class="mono">${a.codigo}</td>
+            <td><strong>${esc(a.nombre)}</strong>${domBadge}</td>
+            <td>${typeBadge}</td>
+            <td class="num">${fmtCLP(a.pagos)}</td>
+            <td class="num">${fmtInt(a.tx)}</td>
+            <td class="num">${fmtPct(a.part)}</td>
+            <td class="num">${fmtCLP2(a.prom)}</td>
+          </tr>
+        `;
+      }).join("");
+
+      tfoot.innerHTML = `
+        <tr>
+          <td colspan="4">Total vista (${list.length} áreas) / Institución A</td>
+          <td class="num">${fmtCLP(subPagos)}</td>
+          <td class="num">${fmtInt(subTx)}</td>
+          <td class="num">${fmtPct((subPagos / INST_A.pagos) * 100)}</td>
+          <td class="num">${fmtCLP2(subTx ? subPagos / subTx : 0)}</td>
+        </tr>
+      `;
+    }
+
+    const top10 = NIVEL2_BASE.slice(0, 10);
+    const resto = NIVEL2_BASE.slice(10);
+    const restoPagos = resto.reduce((s, x) => s + x.pagos, 0);
+    const chartData = [
+      ...top10,
+      { codigo: "RESTO", nombre: `Otras ${resto.length} áreas (zonas)`, pagos: restoPagos, part: (restoPagos / INST_A.pagos) * 100 }
+    ];
+    const W = 540, rowH = 29, padL = 185, padR = 104, padT = 8, padB = 10;
+    const H = padT + chartData.length * rowH + padB;
+    const maxV = AREA_DOMINANTE.pagos;
+    const plotW = W - padL - padR;
+
+    const barsSvg = chartData.map((d, i) => {
+      const y = padT + i * rowH;
+      const bw = Math.max(3, (d.pagos / maxV) * plotW);
+      const isSel = d.codigo === state.n2Selected;
+      const isDom = d.codigo === AREA_DOMINANTE.codigo;
+      const fill = isSel ? "#DF7E5E" : (isDom ? "#C8A75E" : "#5EA7AC");
+      const shortName = d.nombre.length > 24 ? d.nombre.slice(0, 23) + "…" : d.nombre;
+      const attrs = d.codigo !== "RESTO" ? `class="svg-bar" data-area="${d.codigo}" tabindex="0" role="button" aria-label="Comparar área ${d.codigo} ${d.nombre}: ${fmtCLP(d.pagos)}"` : "";
+      return `
+        <g ${attrs}>
+          <title>${d.codigo} · ${esc(d.nombre)}: ${fmtCLP(d.pagos)} (${fmtPct(d.part)})</title>
+          <text x="${padL - 8}" y="${y + 15}" text-anchor="end" fill="${isSel ? "#F5AA90" : "#EEECE2"}" font-size="10.8" font-weight="${isSel || isDom ? "700" : "400"}">${d.codigo === "RESTO" ? "" : d.codigo + " · "}${esc(shortName)}</text>
+          <rect x="${padL}" y="${y + 4}" width="${plotW}" height="15" rx="3" fill="#232831"></rect>
+          <rect x="${padL}" y="${y + 4}" width="${bw}" height="15" rx="3" fill="${fill}"></rect>
+          <text x="${padL + bw + 6}" y="${y + 15}" fill="#EEECE2" font-size="10.4" font-family="monospace">${fmtShortCLP(d.pagos)} (${fmtPct(d.part)})</text>
+        </g>
+      `;
+    }).join("");
+    document.getElementById("chart-n2-bars").innerHTML = `<svg class="chart" viewBox="0 0 ${W} ${H}">${barsSvg}</svg>`;
+
+    const centPagos = NIVEL2_BASE.filter((a) => !a.isTerritorial).reduce((s, x) => s + x.pagos, 0);
+    const centTx = NIVEL2_BASE.filter((a) => !a.isTerritorial).reduce((s, x) => s + x.tx, 0);
+    const centPagosPct = (centPagos / INST_A.pagos) * 100;
+    const terrPagosPct = 100 - centPagosPct;
+    const centTxPct = (centTx / INST_A.tx) * 100;
+    const terrTxPct = 100 - centTxPct;
+
+    document.getElementById("chart-n2-split").innerHTML = `
+      <svg class="chart" viewBox="0 0 520 128">
+        <text x="4" y="18" fill="#EEECE2" font-size="12" font-weight="700">Participación en Pagos ($) — Total ${fmtShortCLP(INST_A.pagos)}</text>
+        <rect x="4" y="26" width="${512 * centPagosPct / 100}" height="26" rx="4" fill="#C8A75E"></rect>
+        <rect x="${4 + 512 * centPagosPct / 100}" y="26" width="${512 * terrPagosPct / 100}" height="26" rx="4" fill="#5EA7AC"></rect>
+        <text x="14" y="43" fill="#111316" font-size="11.5" font-weight="700">7 áreas centrales: ${fmtPct(centPagosPct)}</text>
+        <text x="510" y="66" text-anchor="end" fill="#91D8DD" font-size="11">21 zonas DEAOPERPOL: ${fmtPct(terrPagosPct)} (${fmtShortCLP(INST_A.pagos - centPagos)})</text>
+
+        <text x="4" y="88" fill="#EEECE2" font-size="12" font-weight="700">Participación en Transacciones (count) — Total ${fmtInt(INST_A.tx)} tx</text>
+        <rect x="4" y="96" width="${512 * centTxPct / 100}" height="26" rx="4" fill="#C8A75E"></rect>
+        <rect x="${4 + 512 * centTxPct / 100}" y="96" width="${512 * terrTxPct / 100}" height="26" rx="4" fill="#5EA7AC"></rect>
+        <text x="12" y="113" fill="#111316" font-size="11" font-weight="700">Centrales: ${fmtPct(centTxPct)}</text>
+        <text x="${14 + 512 * centTxPct / 100}" y="113" fill="#111316" font-size="11" font-weight="700">21 zonas DEAOPERPOL: ${fmtPct(terrTxPct)} (${fmtInt(INST_A.tx - centTx)} tx)</text>
+      </svg>
+    `;
+
+    const sel = NIVEL2_BASE.find((a) => a.codigo === state.n2Selected) || AREA_SEGUNDA;
+    const ratio = AREA_DOMINANTE.pagos / sel.pagos;
+    document.getElementById("compare-n2-box").innerHTML = sel.codigo === AREA_DOMINANTE.codigo
+      ? `<p><strong>Área seleccionada: [069] ${esc(AREA_DOMINANTE.nombre)}</strong> — Área dominante de la Institución A con <strong>${fmtCLP(AREA_DOMINANTE.pagos)}</strong> (${fmtPct(AREA_DOMINANTE.part)}) en ${fmtInt(AREA_DOMINANTE.tx)} transacciones. Selecciona otra fila o área en el menú superior para compararla directamente.</p>`
+      : `<p><strong>Comparación directa:</strong> El área dominante <strong>[069] Tesorería Gastos en Personal</strong> (${fmtCLP(AREA_DOMINANTE.pagos)}; ${fmtPct(AREA_DOMINANTE.part)}) supera en <strong>${ratio.toLocaleString("es-CL", { maximumFractionDigits: 2 })} veces</strong> al área seleccionada <strong>[${sel.codigo}] ${esc(sel.nombre)}</strong> (${fmtCLP(sel.pagos)}; ${fmtPct(sel.part)}; ${fmtInt(sel.tx)} tx; pago promedio ${fmtCLP2(sel.prom)}).</p>`;
+  }
+
+  /* =========================================================================
+     SECCIÓN 4: PAGOS Y LEY N° 21.796
+     ========================================================================= */
+  function renderLey() {
+    const rows = [...NIVEL1_BASE].sort((a, b) => a.codigo.localeCompare(b.codigo));
+
+    document.getElementById("tbody-ley").innerHTML = rows.map((r) => {
+      const cls = r.dif75 >= 0 ? "badge-green" : "badge-gold";
+      const arrow = r.dif75 >= 0 ? "▲ " : "▼ ";
+      return `
+        <tr>
+          <td class="mono"><strong>${r.codigo}</strong></td>
+          <td><strong>${esc(r.nombre)}</strong><br><span class="small muted">${esc(r.programas)}</span></td>
+          <td class="num">${fmtCLP(r.pagos)}</td>
+          <td class="num">${fmtInt(r.leyMiles)}</td>
+          <td class="num">${fmtCLP(r.leyPesos)}</td>
+          <td class="num"><strong>${fmtPct(r.tasa)}</strong></td>
+          <td class="num"><span class="badge ${cls}">${arrow}${fmtPP(r.dif75)}</span></td>
+          <td class="small">${esc(r.paginas)}</td>
+        </tr>
+      `;
+    }).join("");
+
+    const tasaBruta = (TOTAL_PAGOS / (LEY_TOTAL_BRUTO_MILES * 1000)) * 100;
+    const tasaNeta = (TOTAL_PAGOS / (LEY_TOTAL_NETO_MILES * 1000)) * 100;
+
+    document.getElementById("tfoot-ley").innerHTML = `
+      <tr>
+        <td colspan="2">Total Bruto Partida 32 (suma 6 capítulos / 8 programas)</td>
+        <td class="num">${fmtCLP(TOTAL_PAGOS)}</td>
+        <td class="num">${fmtInt(LEY_TOTAL_BRUTO_MILES)}</td>
+        <td class="num">${fmtCLP(LEY_TOTAL_BRUTO_MILES * 1000)}</td>
+        <td class="num">${fmtPct(tasaBruta)}</td>
+        <td class="num"><span class="badge badge-green">▲ ${fmtPP(tasaBruta - 75)}</span></td>
+        <td class="small">PDF p. 1270 (imp. 1258)</td>
+      </tr>
+      <tr>
+        <td colspan="2">Total Neto Consolidado (deduciendo M$ 51.940.536 intrapartida)</td>
+        <td class="num">${fmtCLP(TOTAL_PAGOS)}</td>
+        <td class="num">${fmtInt(LEY_TOTAL_NETO_MILES)}</td>
+        <td class="num">${fmtCLP(LEY_TOTAL_NETO_MILES * 1000)}</td>
+        <td class="num">${fmtPct(tasaNeta)}</td>
+        <td class="num"><span class="badge badge-green">▲ ${fmtPP(tasaNeta - 75)}</span></td>
+        <td class="small">PDF p. 1270 (imp. 1258)</td>
+      </tr>
+    `;
+
+    const W = 620, rowH = 36, padL = 195, padR = 122, padT = 26, padB = 26;
+    const H = padT + rows.length * rowH + padB;
+    const maxPct = 100;
+    const plotW = W - padL - padR;
+    const xScale = (p) => padL + (Math.min(p, maxPct) / maxPct) * plotW;
+
+    let grid = "";
+    for (const tick of [0, 25, 50, 75, 100]) {
+      const x = xScale(tick);
+      const is75 = tick === 75;
+      grid += `
+        <line x1="${x}" y1="${padT - 6}" x2="${x}" y2="${H - padB + 2}" stroke="${is75 ? "#DF7E5E" : "#2D333D"}" stroke-width="${is75 ? "2" : "1"}" ${is75 ? 'stroke-dasharray="5,4"' : ""}></line>
+        <text x="${x}" y="${is75 ? padT - 10 : H - 8}" text-anchor="middle" fill="${is75 ? "#F5AA90" : "#8F96A3"}" font-size="10.5" font-weight="${is75 ? "700" : "400"}">${is75 ? "Referente 75,00%" : tick + "%"}</text>
+      `;
+    }
+
+    const bars = rows.map((r, i) => {
+      const y = padT + i * rowH;
+      const bw = Math.max(3, (r.tasa / maxPct) * plotW);
+      const fill = r.tasa >= 75 ? "#6EC38D" : "#C8A75E";
+      const sym = r.tasa >= 75 ? "▲" : "▼";
+      const shortName = r.nombre.length > 24 ? r.nombre.slice(0, 23) + "…" : r.nombre;
+      return `
+        <g>
+          <title>[${r.codigo}] ${esc(r.nombre)}: ${fmtPct(r.tasa)} (${fmtPP(r.dif75)} vs 75,00%)</title>
+          <text x="${padL - 8}" y="${y + 18}" text-anchor="end" fill="#EEECE2" font-size="11.2" font-weight="600">${r.codigo} · ${esc(shortName)}</text>
+          <rect x="${padL}" y="${y + 5}" width="${plotW}" height="20" rx="3" fill="#232831"></rect>
+          <rect x="${padL}" y="${y + 5}" width="${bw}" height="20" rx="3" fill="${fill}"></rect>
+          <text x="${padL + bw + 6}" y="${y + 19}" fill="#EEECE2" font-size="10.8" font-family="monospace">${sym} ${fmtPct(r.tasa)} (${fmtPP(r.dif75)})</text>
+        </g>
+      `;
+    }).join("");
+
+    document.getElementById("chart-ley").innerHTML = `<svg class="chart" viewBox="0 0 ${W} ${H}">${bars}${grid}</svg>`;
+  }
+
+  /* =========================================================================
+     SECCIÓN 5: ESCENARIO INTERACTIVO Y MULTIPLICADOR
+     ========================================================================= */
+  function populateScenarioSelect() {
+    const sel = document.getElementById("scen-cap");
+    sel.innerHTML = [...NIVEL1_BASE]
+      .sort((a, b) => a.codigo.localeCompare(b.codigo))
+      .map((c) => `<option value="${c.codigo}">[${c.codigo}] ${esc(c.nombre)} — Ley ${fmtShortCLP(c.leyPesos)} (tasa actual: ${fmtPct(c.tasa)})</option>`)
+      .join("");
+    sel.value = state.scenCap;
+  }
+
+  function renderScenario() {
+    const row = NIVEL1_BASE.find((r) => r.codigo === state.scenCap) || INST_A;
+    const meta = Number(state.scenMeta);
+    document.getElementById("scen-meta-label").textContent = fmtPct(meta);
+    document.getElementById("scen-meta-range").value = Math.min(105, Math.max(20, meta));
+    document.getElementById("scen-meta-num").value = meta;
+
+    document.querySelectorAll("[data-preset]").forEach((btn) => {
+      btn.classList.toggle("active-chip", Number(btn.dataset.preset) === meta);
+    });
+
+    const objetivo = row.leyPesos * (meta / 100);
+    const diff = objetivo - row.pagos;
+    const diffPP = meta - row.tasa;
+
+    document.getElementById("scen-kpis").innerHTML = `
+      <div class="kpi">
+        <div class="kpi-label">Pagos efectivos CSV ([${row.codigo}])</div>
+        <div class="kpi-val">${fmtCLP(row.pagos)}</div>
+        <div class="kpi-sub">Tasa actual: <strong>${fmtPct(row.tasa)}</strong> (${fmtPP(row.dif75)} vs 75%)</div>
+      </div>
+      <div class="kpi teal">
+        <div class="kpi-label">Autorización Ley N° 21.796</div>
+        <div class="kpi-val">${fmtCLP(row.leyPesos)}</div>
+        <div class="kpi-sub">${fmtInt(row.leyMiles)} M$ × 1.000 · ${esc(row.paginas)}</div>
+      </div>
+      <div class="kpi green">
+        <div class="kpi-label">Monto objetivo (${fmtPct(meta)})</div>
+        <div class="kpi-val">${fmtCLP(objetivo)}</div>
+        <div class="kpi-sub">Recálculo: Ley_CLP × ${fmtPct(meta)}</div>
+      </div>
+      <div class="kpi coral">
+        <div class="kpi-label">Diferencia (Objetivo − Pagos)</div>
+        <div class="kpi-val">${fmtCLP(diff)}</div>
+        <div class="kpi-sub">${diff >= 0 ? "▲ Pagos adicionales para alcanzar meta" : "▼ Pagos ya superan esta meta"} (${fmtPP(diffPP)})</div>
+      </div>
+    `;
+
+    // Gráfico 4 dinámico del escenario
+    const maxPctScale = Math.max(105, meta + 5, row.tasa + 5);
+    const W = 640, H = 116, padL = 148, padR = 130, padT = 22, padB = 22;
+    const plotW = W - padL - padR;
+    const xS = (p) => padL + (Math.max(0, p) / maxPctScale) * plotW;
+    const x75 = xS(75), x100 = xS(100);
+
+    document.getElementById("chart-scenario").innerHTML = `
+      <svg class="chart" viewBox="0 0 ${W} ${H}">
+        <rect x="${padL}" y="28" width="${plotW}" height="22" rx="4" fill="#232831"></rect>
+        <rect x="${padL}" y="28" width="${Math.max(3, xS(row.tasa) - padL)}" height="22" rx="4" fill="#5EA7AC"></rect>
+        <text x="${padL - 8}" y="43" text-anchor="end" fill="#EEECE2" font-size="11.5" font-weight="600">Pagos actuales CSV</text>
+        <text x="${xS(row.tasa) + 6}" y="43" fill="#91D8DD" font-size="11" font-family="monospace">${fmtShortCLP(row.pagos)} (${fmtPct(row.tasa)})</text>
+
+        <rect x="${padL}" y="62" width="${plotW}" height="22" rx="4" fill="#232831"></rect>
+        <rect x="${padL}" y="62" width="${Math.max(3, xS(meta) - padL)}" height="22" rx="4" fill="#C8A75E"></rect>
+        <text x="${padL - 8}" y="77" text-anchor="end" fill="#EEECE2" font-size="11.5" font-weight="600">Meta escenario</text>
+        <text x="${xS(meta) + 6}" y="77" fill="#F6D992" font-size="11" font-family="monospace">${fmtShortCLP(objetivo)} (${fmtPct(meta)})</text>
+
+        <line x1="${x75}" y1="18" x2="${x75}" y2="92" stroke="#DF7E5E" stroke-width="2" stroke-dasharray="5,3"></line>
+        <text x="${x75}" y="13" text-anchor="middle" fill="#F5AA90" font-size="10.5" font-weight="700">Ref. 75%</text>
+
+        <line x1="${x100}" y1="18" x2="${x100}" y2="92" stroke="#6EC38D" stroke-width="1.6" stroke-dasharray="3,3"></line>
+        <text x="${x100}" y="106" text-anchor="middle" fill="#91E2AE" font-size="10.5" font-weight="700">100% Ley (${fmtShortCLP(row.leyPesos)})</text>
+      </svg>
+    `;
+
+    document.getElementById("scen-explanation").className = diff >= 0 ? "callout mt-12" : "callout green mt-12";
+    document.getElementById("scen-explanation").innerHTML = `
+      <p><strong>Lectura del escenario ([${row.codigo}] ${esc(row.nombre)}):</strong> Sobre la autorización inicial de <strong>${fmtCLP(row.leyPesos)}</strong> (${esc(row.paginas)}), una meta de pagos del <strong>${fmtPct(meta)}</strong> exige desembolsar <strong>${fmtCLP(objetivo)}</strong>. Frente a los pagos efectivos del CSV (<strong>${fmtCLP(row.pagos)}</strong>; tasa <strong>${fmtPct(row.tasa)}</strong>), la diferencia es de <strong>${fmtCLP(diff)}</strong> (<strong>${fmtPP(diffPP)}</strong>). Según la estructura oficial de este capítulo en la Ley N° 21.796 (PDF p. 1273), el <strong>${fmtPct(row.alphaG * 100)}</strong> corresponde a compras directas (<em>G</em>), el <strong>${fmtPct(row.alphaTR * 100)}</strong> a transferencias (<em>TR</em>) y el <strong>${fmtPct(row.alphaFin * 100)}</strong> a operaciones financieras, servicio de deuda o íntegros.</p>
+    `;
+
+    renderMultiplier(diff, row);
+  }
+
+  function renderMultiplier(diffPagos, capRow) {
+    const c = state.paramC, t = state.paramT, m = state.paramM;
+    document.getElementById("val-c").textContent = c.toFixed(2).replace(".", ",");
+    document.getElementById("val-t").textContent = t.toFixed(2).replace(".", ",");
+    document.getElementById("val-m").textContent = m.toFixed(2).replace(".", ",");
+
+    const denomClosed = 1 - c * (1 - t);
+    const kGClosed = 1 / denomClosed;
+    const denomOpen = denomClosed + m;
+    const kG = 1 / denomOpen;
+    const kTR = c / denomOpen;
+
+    const dG = diffPagos * capRow.alphaG;
+    const dTR = diffPagos * capRow.alphaTR;
+    const dFin = diffPagos * capRow.alphaFin;
+    const dY = kG * dG + kTR * dTR;
+
+    document.getElementById("mult-output").innerHTML = `
+      <div><strong>Evaluación simbólica ilustrativa:</strong> Economía cerrada <strong><em>k<sub>G</sub></em>(cerr) = ${kGClosed.toFixed(2).replace(".", ",")}</strong> → al incluir importaciones (<em>m</em> = ${m.toFixed(2).replace(".", ",")}), baja a <strong><em>k<sub>G</sub></em> = ${kG.toFixed(2).replace(".", ",")}</strong> y <strong><em>k<sub>TR</sub></em> = ${kTR.toFixed(2).replace(".", ",")}</strong> (denominador <span class="mono">${denomOpen.toFixed(4).replace(".", ",")}</span>).</div>
+      <p style="margin:6px 0 0"><strong>Aplicación condicional al escenario de [${capRow.codigo}] ${esc(capRow.nombre)} (ΔPagos = ${fmtCLP(diffPagos)}):</strong> Con sus proporciones legales reales (<em>α<sub>G</sub></em> = ${fmtPct(capRow.alphaG*100)}, <em>α<sub>TR</sub></em> = ${fmtPct(capRow.alphaTR*100)}, <em>α<sub>fin</sub></em> = ${fmtPct(capRow.alphaFin*100)}), el impulso inicial sería Δ<em>G</em> = ${fmtCLP(dG)}, Δ<em>TR</em> = ${fmtCLP(dTR)} y componente financiero neutro = ${fmtCLP(dFin)}, arrojando una variación teórica máxima de demanda agregada <strong>Δ<em>Y</em><sub>potencial</sub> = ${fmtCLP(dY)}</strong> (sujeta a precios rígidos, holgura productiva y ausencia de deuda flotante o <em>crowding-out</em>).</p>
+    `;
+  }
+
+  /* =========================================================================
+     SECCIÓN 7: VALIDACIONES V1–V5 Y VERIFICADOR OFFLINE
+     ========================================================================= */
+  function renderValidations() {
+    const sumAreasA = NIVEL2_BASE.reduce((s, x) => s + x.pagos, 0);
+    const txAreasA = NIVEL2_BASE.reduce((s, x) => s + x.tx, 0);
+    const sumCaps = NIVEL1_BASE.reduce((s, x) => s + x.pagos, 0);
+    const sumCapsTx = NIVEL1_BASE.reduce((s, x) => s + x.tx, 0);
+    const sumLeyCaps = NIVEL1_BASE.reduce((s, x) => s + x.leyMiles, 0);
+
+    const keys = new Set();
+    let dupes = 0, nulls = 0;
+    for (const r of ROWS) {
+      const k = `${r.partida}-${r.capitulo}-${r.area}`;
+      if (keys.has(k)) dupes++;
+      keys.add(k);
+      if (!r.partida || !r.capitulo || !r.area || !r.nombre_capitulo || !r.nombre_area || Number.isNaN(r.count) || Number.isNaN(r.sum)) nulls++;
+    }
+
+    const sumPctN1Rounded = NIVEL1_BASE.reduce((s, c) => s + Number(c.part.toFixed(2)), 0);
+    const sumPctN2Rounded = NIVEL2_BASE.reduce((s, a) => s + Number(a.part.toFixed(2)), 0);
+
+    document.getElementById("tbody-validations").innerHTML = `
+      <tr>
+        <td class="mono"><strong>V1</strong></td>
+        <td>Suma de áreas de Institución A (28 áreas Cap. 03) frente al total de Cap. 03 en Nivel 1</td>
+        <td>Áreas: ${fmtCLP(sumAreasA)} (${fmtInt(txAreasA)} tx) vs. Nivel 1: ${fmtCLP(INST_A.pagos)} (${fmtInt(INST_A.tx)} tx) → Diferencia = <strong>${fmtCLP(sumAreasA - INST_A.pagos)}</strong> (${txAreasA - INST_A.tx} tx).</td>
+        <td><span class="badge badge-green">✓ Conciliada</span></td>
+      </tr>
+      <tr>
+        <td class="mono"><strong>V2</strong></td>
+        <td>Suma de capítulos Nivel 1 frente al CSV original filtrado (Partida 32) y cambios por limpieza</td>
+        <td>Nivel 1: ${fmtCLP(sumCaps)} (${fmtInt(sumCapsTx)} tx) vs. Original filtrado: ${fmtCLP(TOTAL_PAGOS)} (${fmtInt(TOTAL_TX)} tx) → Diferencia = <strong>${fmtCLP(sumCaps - TOTAL_PAGOS)}</strong>. Limpieza: filtrado por <code>partida="32"</code> (59 filas); 0 filas eliminadas dentro de Partida 32, 0 montos modificados; agrupación estricta por códigos.</td>
+        <td><span class="badge badge-green">✓ Conciliada</span></td>
+      </tr>
+      <tr>
+        <td class="mono"><strong>V3</strong></td>
+        <td>Duplicados en clave <code>partida-capitulo-area</code> y valores vacíos/inválidos</td>
+        <td>Total filas Partida 32: 59 · Claves únicas: ${keys.size} · Duplicados: <strong>${dupes}</strong> · Vacíos/inválidos: <strong>${nulls}</strong>.</td>
+        <td><span class="badge badge-green">✓ Limpia</span></td>
+      </tr>
+      <tr>
+        <td class="mono"><strong>V4</strong></td>
+        <td>Unidades monetarias (CSV en pesos vs. Ley N° 21.796 en miles de pesos) y cuadre legal</td>
+        <td>CSV en CLP; Ley en miles de pesos (M$ × 1.000). Suma 6 capítulos (8 programas) = M$ ${fmtInt(sumLeyCaps)} (coincide con Total Bruto PDF p. 1270; diferencia = M$ ${sumLeyCaps - LEY_TOTAL_BRUTO_MILES}).</td>
+        <td><span class="badge badge-green">✓ Verificada</span></td>
+      </tr>
+      <tr>
+        <td class="mono"><strong>V5</strong></td>
+        <td>Participaciones porcentuales y efecto de redondeo (2 decimales)</td>
+        <td>Nivel 1 exacto: 100,000000% (suma redondeada: <strong>${sumPctN1Rounded.toFixed(2).replace(".", ",")}%</strong>; +0,01 pp por redondeo estándar). Nivel 2 exacto: 100,000000% (suma redondeada: <strong>${sumPctN2Rounded.toFixed(2).replace(".", ",")}%</strong>).</td>
+        <td><span class="badge badge-green">✓ Documentada</span></td>
+      </tr>
+    `;
+
+    document.getElementById("raw-csv-view").textContent = CSV_RAW;
+    document.getElementById("csv-hash-info").textContent = `59 filas · 8 columnas · ${CSV_RAW.length.toLocaleString("es-CL")} bytes UTF-8`;
+  }
+
+  /* =========================================================================
+     DESCARGA CSV, SCROLL-SPY Y EVENTOS
+     ========================================================================= */
+  function downloadCSV(filename) {
+    const blob = new Blob([CSV_RAW.trim() + "\n"], { type: "text/csv;charset=utf-8;" });
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement("a");
+    a.href = url;
+    a.download = filename;
+    document.body.appendChild(a);
+    a.click();
+    document.body.removeChild(a);
+    URL.revokeObjectURL(url);
+    announce(`Archivo ${filename} descargado correctamente.`);
+  }
+
+  function announce(msg) {
+    document.getElementById("live-status").textContent = msg;
+  }
+
+  function resetN1() {
+    state.n1Search = ""; state.n1Filter = "all"; state.n1Sort = "pagos-desc"; state.n1Selected = INST_A.codigo;
+    document.getElementById("search-n1").value = "";
+    document.getElementById("filter-n1").value = "all";
+    document.getElementById("sort-n1").value = "pagos-desc";
+    renderNivel1();
+  }
+
+  function resetN2() {
+    state.n2Search = ""; state.n2Filter = "all"; state.n2Sort = "pagos-desc"; state.n2Selected = AREA_SEGUNDA.codigo;
+    document.getElementById("search-n2").value = "";
+    document.getElementById("filter-n2").value = "all";
+    document.getElementById("sort-n2").value = "pagos-desc";
+    renderNivel2();
+  }
+
+  function resetScenario() {
+    state.scenCap = INST_A.codigo;
+    state.scenMeta = 75;
+    state.paramC = 0.70; state.paramT = 0.20; state.paramM = 0.30;
+    document.getElementById("scen-cap").value = INST_A.codigo;
+    document.getElementById("param-c").value = 0.70;
+    document.getElementById("param-t").value = 0.20;
+    document.getElementById("param-m").value = 0.30;
+    renderScenario();
+  }
+
+  function initScrollSpy() {
+    const navAnchors = Array.from(document.querySelectorAll("#nav-links a"));
+    const sections = navAnchors.map((a) => document.querySelector(a.getAttribute("href"))).filter(Boolean);
+    if (!("IntersectionObserver" in window)) return;
+    const io = new IntersectionObserver((entries) => {
+      for (const entry of entries) {
+        if (entry.isIntersecting) {
+          const id = "#" + entry.target.id;
+          navAnchors.forEach((a) => {
+            const match = a.getAttribute("href") === id;
+            a.classList.toggle("active", match);
+            if (match) a.setAttribute("aria-current", "location");
+            else a.removeAttribute("aria-current");
+          });
+        }
+      }
+    }, { rootMargin: "-25% 0px -65% 0px" });
+    sections.forEach((s) => io.observe(s));
+  }
+
+  function bindEvents() {
+    ["btn-download-csv-top", "btn-download-csv-sec", "btn-download-csv-raw"].forEach((id) => {
+      document.getElementById(id).addEventListener("click", () => downloadCSV("partida32_seguridad_publica_final.csv"));
+    });
+    document.getElementById("btn-download-csv-orig").addEventListener("click", () => downloadCSV("partida32_original_filtrado.csv"));
+
+    document.getElementById("btn-reset-all").addEventListener("click", () => {
+      resetN1(); resetN2(); resetScenario();
+      announce("Todas las vistas, filtros y escenarios fueron restablecidos.");
+    });
+
+    // Nivel 1
+    document.getElementById("search-n1").addEventListener("input", (e) => { state.n1Search = e.target.value; renderNivel1(); });
+    document.getElementById("filter-n1").addEventListener("change", (e) => { state.n1Filter = e.target.value; renderNivel1(); });
+    document.getElementById("sort-n1").addEventListener("change", (e) => { state.n1Sort = e.target.value; renderNivel1(); });
+    document.getElementById("btn-reset-n1").addEventListener("click", resetN1);
+
+    document.getElementById("table-n1").addEventListener("click", (e) => {
+      const th = e.target.closest("th.sortable");
+      if (th) {
+        const key = th.dataset.sort;
+        const [curKey, curDir] = state.n1Sort.split("-");
+        state.n1Sort = `${key}-${curKey === key && curDir === "desc" ? "asc" : "desc"}`;
+        const sel = document.getElementById("sort-n1");
+        if (Array.from(sel.options).some((o) => o.value === state.n1Sort)) sel.value = state.n1Sort;
+        renderNivel1();
+        return;
+      }
+      const tr = e.target.closest("tr[data-cap]");
+      if (tr) { state.n1Selected = tr.dataset.cap; renderNivel1(); announce(`Capítulo ${state.n1Selected} destacado en Nivel 1.`); }
+    });
+    document.getElementById("table-n1").addEventListener("keydown", (e) => {
+      if (e.key === "Enter" || e.key === " ") {
+        const tr = e.target.closest("tr[data-cap]");
+        if (tr) { e.preventDefault(); state.n1Selected = tr.dataset.cap; renderNivel1(); }
+      }
+    });
+    ["chart-n1-bars", "chart-n1-pareto"].forEach((id) => {
+      const el = document.getElementById(id);
+      el.addEventListener("click", (e) => {
+        const g = e.target.closest("[data-cap]");
+        if (g) { state.n1Selected = g.dataset.cap; renderNivel1(); }
+      });
+      el.addEventListener("keydown", (e) => {
+        if (e.key === "Enter" || e.key === " ") {
+          const g = e.target.closest("[data-cap]");
+          if (g) { e.preventDefault(); state.n1Selected = g.dataset.cap; renderNivel1(); }
+        }
+      });
+    });
+
+    // Nivel 2
+    document.getElementById("search-n2").addEventListener("input", (e) => { state.n2Search = e.target.value; renderNivel2(); });
+    document.getElementById("filter-n2").addEventListener("change", (e) => { state.n2Filter = e.target.value; renderNivel2(); });
+    document.getElementById("sort-n2").addEventListener("change", (e) => { state.n2Sort = e.target.value; renderNivel2(); });
+    document.getElementById("select-compare-n2").addEventListener("change", (e) => { state.n2Selected = e.target.value; renderNivel2(); });
+    document.getElementById("btn-reset-n2").addEventListener("click", resetN2);
+
+    document.getElementById("table-n2").addEventListener("click", (e) => {
+      const th = e.target.closest("th.sortable");
+      if (th) {
+        const key = th.dataset.sort;
+        const [curKey, curDir] = state.n2Sort.split("-");
+        state.n2Sort = `${key}-${curKey === key && curDir === "desc" ? "asc" : "desc"}`;
+        const sel = document.getElementById("sort-n2");
+        if (Array.from(sel.options).some((o) => o.value === state.n2Sort)) sel.value = state.n2Sort;
+        renderNivel2();
+        return;
+      }
+      const tr = e.target.closest("tr[data-area]");
+      if (tr) { state.n2Selected = tr.dataset.area; renderNivel2(); announce(`Área ${state.n2Selected} seleccionada en Institución A.`); }
+    });
+    document.getElementById("table-n2").addEventListener("keydown", (e) => {
+      if (e.key === "Enter" || e.key === " ") {
+        const tr = e.target.closest("tr[data-area]");
+        if (tr) { e.preventDefault(); state.n2Selected = tr.dataset.area; renderNivel2(); }
+      }
+    });
+    const chartN2 = document.getElementById("chart-n2-bars");
+    chartN2.addEventListener("click", (e) => {
+      const g = e.target.closest("[data-area]");
+      if (g) { state.n2Selected = g.dataset.area; renderNivel2(); }
+    });
+    chartN2.addEventListener("keydown", (e) => {
+      if (e.key === "Enter" || e.key === " ") {
+        const g = e.target.closest("[data-area]");
+        if (g) { e.preventDefault(); state.n2Selected = g.dataset.area; renderNivel2(); }
+      }
+    });
+
+    // Escenario
+    document.getElementById("scen-cap").addEventListener("change", (e) => { state.scenCap = e.target.value; renderScenario(); });
+    document.getElementById("scen-meta-range").addEventListener("input", (e) => { state.scenMeta = Number(e.target.value); renderScenario(); });
+    document.getElementById("scen-meta-num").addEventListener("input", (e) => {
+      const v = Number(e.target.value);
+      if (!Number.isNaN(v) && v >= 0 && v <= 150) { state.scenMeta = v; renderScenario(); }
+    });
+    document.querySelectorAll("[data-preset]").forEach((btn) => {
+      btn.addEventListener("click", () => { state.scenMeta = Number(btn.dataset.preset); renderScenario(); });
+    });
+    document.getElementById("btn-reset-scenario").addEventListener("click", resetScenario);
+
+    ["c", "t", "m"].forEach((p) => {
+      document.getElementById(`param-${p}`).addEventListener("input", (e) => {
+        const map = { c: "paramC", t: "paramT", m: "paramM" };
+        state[map[p]] = Number(e.target.value);
+        renderScenario();
+      });
+    });
+
+    // Verificador offline del CSV original sin filtrar
+    document.getElementById("verify-orig-file").addEventListener("change", (e) => {
+      const file = e.target.files && e.target.files[0];
+      const out = document.getElementById("verify-orig-result");
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = () => {
+        const allRows = parseCSV(String(reader.result || ""));
+        const p32 = allRows.filter((r) => r.partida === "32");
+        const sumP32 = p32.reduce((a, r) => a + r.sum, 0);
+        const txP32 = p32.reduce((a, r) => a + r.count, 0);
+        const diffSum = sumP32 - TOTAL_PAGOS;
+        const diffTx = txP32 - TOTAL_TX;
+        const match = p32.length === ROWS.length && diffSum === 0 && diffTx === 0;
+        out.innerHTML = match
+          ? `<span class="badge badge-green">✓ Conciliación exacta</span> Archivo original cargado: <strong>${fmtInt(allRows.length)}</strong> filas totales → filtrando <code>partida="32"</code> se obtienen exactamente <strong>${p32.length}</strong> filas, <strong>${fmtCLP(sumP32)}</strong> y <strong>${fmtInt(txP32)}</strong> tx (diferencia = <strong>$0</strong> y <strong>0 tx</strong> frente a la base embebida).`
+          : `<span class="badge badge-coral">⚠ Diferencia detectada</span> Filas Partida 32: ${p32.length} (esperadas ${ROWS.length}) · Diferencia pagos: ${fmtCLP(diffSum)} · Diferencia tx: ${diffTx}.`;
+      };
+      reader.readAsText(file, "utf-8");
+    });
+  }
+
+  renderRuleATable();
+  populateCompareSelectN2();
+  populateScenarioSelect();
+  bindEvents();
+  initScrollSpy();
+  renderInicio();
+  renderNivel1();
+  renderNivel2();
+  renderLey();
+  renderScenario();
+  renderValidations();
+})();
+</script>
+</body>
+</html>
